@@ -1,0 +1,24 @@
+# 本地私享与原始参考文件（严禁上传至公开仓库）
+**/_私享不公开/
+_私享不公开/
+
+# 构建过程、临时切片与工程脚本目录
+_work/
+**/_work/
+work/
+**/work/
+.backups/
+**/.backups/
+
+# 严禁同步冗余打包压缩包
+*.zip
+*.rar
+*.7z
+
+# macOS / Windows / 编辑器系统隐藏文件
+.DS_Store
+**/.DS_Store
+Thumbs.db
+~$*
+*.tmp
+*.bak
