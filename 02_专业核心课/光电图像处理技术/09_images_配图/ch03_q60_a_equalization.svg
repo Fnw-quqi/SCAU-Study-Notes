@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" width="680" height="290">
+  <rect x="2" y="2" width="676" height="286" rx="12" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="1.2"/>
+  <text x="340.0" y="27.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#1E1E1D" text-anchor="middle">Q3.60(a) 直方图均衡化：面积守恒与变换曲线 s = T(r) = r²/(L−1)</text>
+  <rect x="16.0" y="42.0" width="184.0" height="232.0" rx="8" fill="#FFFFFF" stroke="#E5E4DF" stroke-width="1.1"/>
+  <text x="27.0" y="63.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#042C53" text-anchor="start">输入 PDF  p<tspan dy="2.9" font-size="8.9">r</tspan><tspan dy="-2.9">(r)</tspan></text>
+  <rect x="134.0" y="50.5" width="58.0" height="17.0" rx="5" fill="#E6F1FB" stroke="#378ADD" stroke-width="1.0"/>
+  <text x="163.0" y="62.5" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.0" font-weight="500" fill="#042C53" text-anchor="middle">偏亮斜三角</text>
+  <line x1="64.0" y1="185.5" x2="176.0" y2="185.5" stroke="#E5E4DF" stroke-width="0.9" stroke-dasharray="3 3" stroke-linecap="round"/>
+  <text x="59.0" y="189.3" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5C5C5A" text-anchor="end">1/(L−1)</text>
+  <line x1="64.0" y1="130.9" x2="176.0" y2="130.9" stroke="#E5E4DF" stroke-width="0.9" stroke-dasharray="3 3" stroke-linecap="round"/>
+  <text x="59.0" y="134.7" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5C5C5A" text-anchor="end">2/(L−1)</text>
+  <polygon points="64.0,240.0 120.0,240.0 120.0,185.5" fill="#E6F1FB" stroke="none"/>
+  <line x1="120.0" y1="240.0" x2="120.0" y2="185.5" stroke="#378ADD" stroke-width="1.1" stroke-dasharray="3 2" stroke-linecap="round"/>
+  <line x1="176.0" y1="240.0" x2="176.0" y2="130.9" stroke="#378ADD" stroke-width="1.0" stroke-dasharray="3 3" stroke-linecap="round"/>
+  <line x1="64.0" y1="240.0" x2="176.0" y2="130.9" stroke="#378ADD" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="120.0" cy="185.5" r="3.2" fill="#378ADD" stroke="#FFFFFF" stroke-width="1.0"/>
+  <line x1="64.0" y1="240.0" x2="182.0" y2="240.0" stroke="#2C2C2A" stroke-width="1.2" stroke-linecap="round"/>
+  <polygon points="187.0,240.0 180.5,243.0 180.5,237.0" fill="#2C2C2A"/>
+  <line x1="64.0" y1="240.0" x2="64.0" y2="113.0" stroke="#2C2C2A" stroke-width="1.2" stroke-linecap="round"/>
+  <polygon points="64.0,108.0 67.0,114.5 61.0,114.5" fill="#2C2C2A"/>
+  <text x="189.0" y="244.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#2C2C2A" text-anchor="start">r</text>
+  <text x="70.0" y="111.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#2C2C2A" text-anchor="start">p<tspan dy="2.8" font-size="8.5">r</tspan><tspan dy="-2.8"></tspan></text>
+  <text x="60.0" y="254.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5C5C5A" text-anchor="middle">0</text>
+  <text x="120.0" y="255.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#1B5C99" text-anchor="middle">0.5(L−1)</text>
+  <text x="176.0" y="255.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5C5C5A" text-anchor="middle">L−1</text>
+  <line x1="102.1" y1="223.6" x2="98.0" y2="164.0" stroke="#378ADD" stroke-width="1.0"/>
+  <rect x="70.0" y="145.5" width="56.0" height="17.0" rx="5" fill="#E6F1FB" stroke="#378ADD" stroke-width="1.0"/>
+  <text x="98.0" y="157.7" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#042C53" text-anchor="middle">面积 0.25</text>
+  <text x="174.0" y="86.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="11.0" font-weight="500" fill="#1B5C99" text-anchor="end">2r / (L−1)²</text>
+  <line x1="203.0" y1="166.0" x2="217.5" y2="166.0" stroke="#378ADD" stroke-width="1.8" stroke-linecap="round"/>
+  <polygon points="223.0,166.0 216.0,169.5 216.0,162.5" fill="#378ADD"/>
+  <text x="213.0" y="156.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#042C53" text-anchor="middle">T(r)</text>
+  <rect x="226.0" y="42.0" width="184.0" height="232.0" rx="8" fill="#FFFFFF" stroke="#E5E4DF" stroke-width="1.1"/>
+  <text x="237.0" y="63.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#04342C" text-anchor="start">均衡 PDF  p<tspan dy="2.9" font-size="8.9">s</tspan><tspan dy="-2.9">(s)</tspan></text>
+  <rect x="348.0" y="50.5" width="54.0" height="17.0" rx="5" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1.0"/>
+  <text x="375.0" y="62.5" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.0" font-weight="500" fill="#04342C" text-anchor="middle">均匀桥梁</text>
+  <line x1="274.0" y1="185.5" x2="386.0" y2="185.5" stroke="#E5E4DF" stroke-width="0.9" stroke-dasharray="3 3" stroke-linecap="round"/>
+  <text x="269.0" y="189.3" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5C5C5A" text-anchor="end">1/(L−1)</text>
+  <line x1="274.0" y1="130.9" x2="386.0" y2="130.9" stroke="#E5E4DF" stroke-width="0.9" stroke-dasharray="3 3" stroke-linecap="round"/>
+  <text x="269.0" y="134.7" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5C5C5A" text-anchor="end">2/(L−1)</text>
+  <rect x="274.0" y="185.5" width="28.0" height="54.5" fill="#E1F5EE" stroke="none"/>
+  <line x1="302.0" y1="240.0" x2="302.0" y2="185.5" stroke="#1D9E75" stroke-width="1.1" stroke-dasharray="3 2" stroke-linecap="round"/>
+  <line x1="386.0" y1="240.0" x2="386.0" y2="185.5" stroke="#1D9E75" stroke-width="1.0" stroke-dasharray="3 3" stroke-linecap="round"/>
+  <line x1="274.0" y1="185.5" x2="386.0" y2="185.5" stroke="#1D9E75" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="302.0" cy="185.5" r="3.2" fill="#1D9E75" stroke="#FFFFFF" stroke-width="1.0"/>
+  <line x1="274.0" y1="240.0" x2="392.0" y2="240.0" stroke="#2C2C2A" stroke-width="1.2" stroke-linecap="round"/>
+  <polygon points="397.0,240.0 390.5,243.0 390.5,237.0" fill="#2C2C2A"/>
+  <line x1="274.0" y1="240.0" x2="274.0" y2="113.0" stroke="#2C2C2A" stroke-width="1.2" stroke-linecap="round"/>
+  <polygon points="274.0,108.0 277.0,114.5 271.0,114.5" fill="#2C2C2A"/>
+  <text x="399.0" y="244.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#2C2C2A" text-anchor="start">s</text>
+  <text x="280.0" y="111.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#2C2C2A" text-anchor="start">p<tspan dy="2.8" font-size="8.5">s</tspan><tspan dy="-2.8"></tspan></text>
+  <text x="270.0" y="254.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5C5C5A" text-anchor="middle">0</text>
+  <text x="308.0" y="255.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0F6E56" text-anchor="middle">0.25(L−1)</text>
+  <text x="386.0" y="255.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5C5C5A" text-anchor="middle">L−1</text>
+  <line x1="288.0" y1="212.7" x2="308.0" y2="164.5" stroke="#1D9E75" stroke-width="1.0"/>
+  <rect x="284.0" y="147.0" width="56.0" height="17.0" rx="5" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1.0"/>
+  <text x="312.0" y="159.1" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#04342C" text-anchor="middle">面积 0.25</text>
+  <text x="384.0" y="86.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="11.0" font-weight="500" fill="#0F6E56" text-anchor="end">1 / (L−1)</text>
+  <rect x="420.0" y="42.0" width="244.0" height="232.0" rx="8" fill="#FFFFFF" stroke="#E5E4DF" stroke-width="1.1"/>
+  <text x="432.0" y="63.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#042C53" text-anchor="start">均衡变换曲线 s = T(r)</text>
+  <rect x="600.0" y="50.5" width="56.0" height="17.0" rx="5" fill="#E6F1FB" stroke="#378ADD" stroke-width="1.0"/>
+  <text x="628.0" y="62.5" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.0" font-weight="500" fill="#042C53" text-anchor="middle">下凹压暗</text>
+  <line x1="476.0" y1="92.0" x2="624.0" y2="92.0" stroke="#E5E4DF" stroke-width="0.9" stroke-dasharray="3 3" stroke-linecap="round"/>
+  <line x1="624.0" y1="240.0" x2="624.0" y2="92.0" stroke="#E5E4DF" stroke-width="0.9" stroke-dasharray="3 3" stroke-linecap="round"/>
+  <line x1="476.0" y1="240.0" x2="624.0" y2="92.0" stroke="#888780" stroke-width="1.2" stroke-dasharray="5 3" stroke-linecap="round"/>
+  <rect x="522.2" y="146.5" width="32.0" height="14.0" rx="3" fill="#FFFFFF" stroke="none"/>
+  <text x="538.2" y="157.1" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#888780" text-anchor="middle">s = r</text>
+  <line x1="550.0" y1="240.0" x2="550.0" y2="203.0" stroke="#378ADD" stroke-width="1.1" stroke-dasharray="3 2" stroke-linecap="round"/>
+  <line x1="476.0" y1="203.0" x2="550.0" y2="203.0" stroke="#1D9E75" stroke-width="1.1" stroke-dasharray="3 2" stroke-linecap="round"/>
+  <polyline points="476.0,240.0 478.5,240.0 480.9,239.8 483.4,239.6 485.9,239.3 488.3,239.0 490.8,238.5 493.3,238.0 495.7,237.4 498.2,236.7 500.7,235.9 503.1,235.0 505.6,234.1 508.1,233.1 510.5,231.9 513.0,230.8 515.5,229.5 517.9,228.1 520.4,226.7 522.9,225.2 525.3,223.6 527.8,221.9 530.3,220.1 532.7,218.3 535.2,216.3 537.7,214.3 540.1,212.2 542.6,210.0 545.1,207.8 547.5,205.4 550.0,203.0 552.5,200.5 554.9,197.9 557.4,195.2 559.9,192.5 562.3,189.6 564.8,186.7 567.3,183.7 569.7,180.6 572.2,177.5 574.7,174.2 577.1,170.9 579.6,167.5 582.1,164.0 584.5,160.4 587.0,156.8 589.5,153.0 591.9,149.2 594.4,145.3 596.9,141.3 599.3,137.2 601.8,133.1 604.3,128.8 606.7,124.5 609.2,120.1 611.7,115.6 614.1,111.1 616.6,106.4 619.1,101.7 621.5,96.9 624.0,92.0" fill="none" stroke="#378ADD" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="476.0" y1="240.0" x2="632.0" y2="240.0" stroke="#2C2C2A" stroke-width="1.2" stroke-linecap="round"/>
+  <polygon points="637.0,240.0 630.5,243.0 630.5,237.0" fill="#2C2C2A"/>
+  <line x1="476.0" y1="240.0" x2="476.0" y2="84.0" stroke="#2C2C2A" stroke-width="1.2" stroke-linecap="round"/>
+  <polygon points="476.0,79.0 479.0,85.5 473.0,85.5" fill="#2C2C2A"/>
+  <text x="639.0" y="244.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#2C2C2A" text-anchor="start">r</text>
+  <text x="482.0" y="82.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#2C2C2A" text-anchor="start">s</text>
+  <circle cx="476.0" cy="240.0" r="3.4" fill="#FFFFFF" stroke="#378ADD" stroke-width="1.8"/>
+  <circle cx="624.0" cy="92.0" r="3.4" fill="#FFFFFF" stroke="#378ADD" stroke-width="1.8"/>
+  <circle cx="550.0" cy="203.0" r="4.0" fill="#378ADD" stroke="#FFFFFF" stroke-width="1.3"/>
+  <line x1="550.0" y1="168.0" x2="550.0" y2="194.0" stroke="#1B5C99" stroke-width="1.2" stroke-linecap="round"/>
+  <polygon points="550.0,198.0 547.2,192.5 552.8,192.5" fill="#1B5C99"/>
+  <text x="470.0" y="254.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5C5C5A" text-anchor="middle">0</text>
+  <text x="550.0" y="255.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#1B5C99" text-anchor="middle">0.5(L−1)</text>
+  <text x="624.0" y="255.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5C5C5A" text-anchor="middle">L−1</text>
+  <text x="471.0" y="206.8" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.0" font-weight="500" fill="#0F6E56" text-anchor="end">0.25(L−1)</text>
+  <text x="471.0" y="95.8" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5C5C5A" text-anchor="end">L−1</text>
+  <rect x="555.9" y="209.4" width="74.0" height="15.0" rx="3" fill="#FFFFFF" stroke="none"/>
+  <text x="592.9" y="220.8" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#042C53" text-anchor="middle">T(r)=r²/(L−1)</text>
+</svg>
