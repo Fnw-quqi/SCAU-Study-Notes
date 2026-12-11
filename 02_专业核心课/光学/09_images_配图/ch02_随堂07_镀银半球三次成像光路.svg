@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" width="680" height="410">
+  <rect x="2" y="2" width="676" height="406" rx="12" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="1.2"/>
+  <text x="340.0" y="28" text-anchor="middle" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#1E1E1D">镀银玻璃半球三次逐次成像光路（凸面折射 → 平面反射 → 凸面折射）</text>
+  <line x1="25" y1="185.0" x2="655" y2="185.0" stroke="#5F5E5A" stroke-width="1.0" stroke-linecap="round"/>
+  <polygon points="655.00,185.00 649.00,187.52 649.00,182.48" fill="#5F5E5A"/>
+  <!-- 镀银玻璃半球主体 -->
+  <path d="M 379.0,121.0 A 64.0,64.0 0 0 0 379.0,249.0 Z" fill="#E1F5EE" fill-opacity="0.65" stroke="#1D9E75" stroke-width="1.4"/>
+  <line x1="379.0" y1="111.0" x2="379.0" y2="259.0" stroke="#4A5568" stroke-width="2.0"/>
+  <line x1="379.0" y1="115" x2="385.0" y2="121" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="123" x2="385.0" y2="129" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="131" x2="385.0" y2="137" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="139" x2="385.0" y2="145" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="147" x2="385.0" y2="153" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="155" x2="385.0" y2="161" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="163" x2="385.0" y2="169" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="171" x2="385.0" y2="177" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="179" x2="385.0" y2="185" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="187" x2="385.0" y2="193" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="195" x2="385.0" y2="201" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="203" x2="385.0" y2="209" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="211" x2="385.0" y2="217" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="219" x2="385.0" y2="225" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="227" x2="385.0" y2="233" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="235" x2="385.0" y2="241" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="243" x2="385.0" y2="249" stroke="#718096" stroke-width="1.0"/>
+  <line x1="379.0" y1="251" x2="385.0" y2="257" stroke="#718096" stroke-width="1.0"/>
+  <circle cx="315.0" cy="185.0" r="2.2" fill="#1E1E1D"/>
+  <line x1="315.0" y1="185.0" x2="303.0" y2="213.0" stroke="#5F5E5A" stroke-width="0.7" stroke-dasharray="2,2"/>
+  <rect x="277.4" y="210.8" width="23.6" height="16.0" rx="3" fill="#FAF9F5" fill-opacity="0.95"/>
+  <text x="301.0" y="223.0" text-anchor="end" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#1E1E1D">O₁</text>
+  <circle cx="379.0" cy="185.0" r="2.2" fill="#1E1E1D"/>
+  <line x1="379.0" y1="185.0" x2="391.0" y2="213.0" stroke="#5F5E5A" stroke-width="0.7" stroke-dasharray="2,2"/>
+  <rect x="391.0" y="210.8" width="54.8" height="16.0" rx="3" fill="#FAF9F5" fill-opacity="0.95"/>
+  <text x="391.0" y="223.0" text-anchor="start" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#1E1E1D">O₂ (C)</text>
+  <!-- 物体 PQ -->
+  <line x1="59.0" y1="185.0" x2="59.0" y2="149.0" stroke="#7F77DD" stroke-width="2.4" stroke-linecap="round"/>
+  <polygon points="59.00,149.00 55.64,141.00 62.36,141.00" fill="#7F77DD"/>
+  <rect x="50.8" y="128.9" width="16.5" height="17.0" rx="3" fill="#FAF9F5" fill-opacity="0.95"/>
+  <text x="59.0" y="142.0" text-anchor="middle" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#26215C">P</text>
+  <rect x="50.8" y="187.9" width="16.5" height="17.0" rx="3" fill="#FAF9F5" fill-opacity="0.95"/>
+  <text x="59.0" y="201.0" text-anchor="middle" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#26215C">Q</text>
+  <rect x="22.8" y="203.7" width="72.4" height="15.0" rx="3" fill="#FAF9F5" fill-opacity="0.95"/>
+  <text x="59.0" y="215.0" text-anchor="middle" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#5F5E5A">(s₁ = 4R)</text>
+  <!-- 最终实像 P′Q′ -->
+  <line x1="241.85714285714286" y1="185.0" x2="241.85714285714286" y2="200.42857142857142" stroke="#D85A30" stroke-width="2.4" stroke-linecap="round"/>
+  <polygon points="241.86,200.43 245.22,208.43 238.50,208.43" fill="#D85A30"/>
+  <line x1="241.85714285714286" y1="200.42857142857142" x2="255.85714285714286" y2="222.42857142857142" stroke="#D85A30" stroke-width="0.7" stroke-dasharray="2,2"/>
+  <rect x="257.9" y="217.4" width="24.9" height="17.0" rx="3" fill="#FAF9F5" fill-opacity="0.95"/>
+  <text x="257.9" y="230.4" text-anchor="start" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#4A1B0C">P′</text>
+  <line x1="241.85714285714286" y1="185.0" x2="257.8571428571429" y2="167.0" stroke="#D85A30" stroke-width="0.7" stroke-dasharray="2,2"/>
+  <rect x="259.9" y="153.9" width="24.9" height="17.0" rx="3" fill="#FAF9F5" fill-opacity="0.95"/>
+  <text x="259.9" y="167.0" text-anchor="start" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#4A1B0C">Q′</text>
+  <rect x="257.9" y="237.1" width="79.5" height="15.0" rx="3" fill="#FAF9F5" fill-opacity="0.95"/>
+  <text x="257.9" y="248.4" text-anchor="start" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#4A1B0C">s₃′ = ⁸⁄₇R</text>
+  <line x1="59.0" y1="149.0" x2="326.0849737787082" y2="149.0" stroke="#1B5C99" stroke-width="1.4"/>
+  <polygon points="182.76,149.00 175.61,146.27 175.61,151.73" fill="#1B5C99"/>
+  <line x1="326.0849737787082" y1="149.0" x2="379.0" y2="161.0" stroke="#1B5C99" stroke-width="1.4"/>
+  <polygon points="358.67,156.39 352.31,152.15 351.10,157.47" fill="#1B5C99"/>
+  <line x1="379.0" y1="161.0" x2="465.0" y2="144.875" stroke="#1B5C99" stroke-width="1.0" stroke-dasharray="3,3"/>
+  <line x1="379.0" y1="161.0" x2="316.13506541799313" y2="173.0" stroke="#1B5C99" stroke-width="1.4"/>
+  <polygon points="344.06,167.67 351.59,169.01 350.57,163.65" fill="#1B5C99"/>
+  <line x1="316.13506541799313" y1="173.0" x2="206.85714285714286" y2="213.55357142857142" stroke="#1B5C99" stroke-width="1.4"/>
+  <polygon points="271.93,189.32 279.58,189.41 277.69,184.29" fill="#1B5C99"/>
+  <line x1="59.0" y1="149.0" x2="315.0" y2="185.0" stroke="#1D9E75" stroke-width="1.4"/>
+  <polygon points="190.54,167.50 183.84,163.80 183.08,169.21" fill="#1D9E75"/>
+  <line x1="315.0" y1="185.0" x2="379.0" y2="191.0" stroke="#1D9E75" stroke-width="1.4"/>
+  <polygon points="353.76,188.63 346.90,185.25 346.39,190.68" fill="#1D9E75"/>
+  <line x1="379.0" y1="191.0" x2="465.0" y2="199.0625" stroke="#1D9E75" stroke-width="1.0" stroke-dasharray="3,3"/>
+  <line x1="379.0" y1="191.0" x2="316.13506541799313" y2="197.0" stroke="#1D9E75" stroke-width="1.4"/>
+  <polygon points="344.01,194.34 351.39,196.38 350.87,190.94" fill="#1D9E75"/>
+  <line x1="316.13506541799313" y1="197.0" x2="206.85714285714286" y2="202.06919642857142" stroke="#1D9E75" stroke-width="1.4"/>
+  <polygon points="271.71,199.05 278.98,201.45 278.73,195.99" fill="#1D9E75"/>
+  <rect x="475.0" y="154.7" width="143.8" height="15.0" rx="3" fill="#FAF9F5" fill-opacity="0.95"/>
+  <text x="475.0" y="166.0" text-anchor="start" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1B5C99">指向虚物 S₁′ (s₁′ = 6R)</text>
+  <!-- 成像三步拆解卡片 -->
+  <rect x="434.0" y="210.0" width="230" height="150" rx="6" fill="#FFFFFF" fill-opacity="0.9" stroke="#E5E4DF" stroke-width="1.0"/>
+  <text x="444.0" y="230.0" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#1E1E1D">三次逐次成像物理拆解：</text>
+  <text x="444.0" y="254.0" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1E1E1D">① 凸面折射：</text>
+  <text x="512.0" y="254.0" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#1E1E1D">s₁′ = +6R, V₁ = −1.0</text>
+  <text x="444.0" y="280.0" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1E1E1D">② 平面反射：</text>
+  <text x="512.0" y="280.0" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#1E1E1D">s₂′ = +5R, V₂ = +1.0</text>
+  <text x="444.0" y="306.0" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#1E1E1D">③ 凸面折射：</text>
+  <text x="512.0" y="306.0" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#1E1E1D">s₃′ = +⁸⁄₇R, V₃ = +³⁄₇</text>
+  <text x="444.0" y="332.0" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#4A1B0C">总成像系统：</text>
+  <text x="512.0" y="332.0" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#4A1B0C">s′ = ⁸⁄₇R (顶点左侧), V = −³⁄₇</text>
+  <line x1="59.0" y1="271.0" x2="315.0" y2="271.0" stroke="#888780" stroke-width="0.8"/>
+  <line x1="59.0" y1="267.0" x2="59.0" y2="275.0" stroke="#888780" stroke-width="0.8"/>
+  <line x1="315.0" y1="267.0" x2="315.0" y2="275.0" stroke="#888780" stroke-width="0.8"/>
+  <rect x="147.2" y="269.6" width="79.5" height="15.0" rx="3" fill="#FAF9F5" fill-opacity="0.95"/>
+  <text x="187.0" y="281.0" text-anchor="middle" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#5F5E5A">物距 s₁ = 4R</text>
+  <line x1="315.0" y1="271.0" x2="379.0" y2="271.0" stroke="#888780" stroke-width="0.8"/>
+  <line x1="379.0" y1="267.0" x2="379.0" y2="275.0" stroke="#888780" stroke-width="0.8"/>
+  <rect x="339.4" y="269.6" width="15.2" height="15.0" rx="3" fill="#FAF9F5" fill-opacity="0.95"/>
+  <text x="347.0" y="281.0" text-anchor="middle" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#5F5E5A">R</text>
+</svg>

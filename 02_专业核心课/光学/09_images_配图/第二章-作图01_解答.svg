@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350">
+  <!-- 背景圆角底板 -->
+  <rect x="2" y="2" width="676" height="346" rx="12" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="1.2"/>
+
+  <!-- 顶部主标题 -->
+  <text x="340.0" y="28" text-anchor="middle" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#1E1E1D">凸透镜成像基点作图（物在焦点之内成正立放大虚像）</text>
+
+  <!-- 主光轴 -->
+  <line x1="30" y1="195.0" x2="650" y2="195.0" stroke="#5F5E5A" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="650.00,195.00 642.50,198.15 642.50,191.85" fill="#5F5E5A"/>
+
+  <!-- 凸透镜示意（细长双凸形体 + 光心主平面） -->
+  <!-- 透镜透光体 -->
+  <path d="M 370.0,88 Q 358.0,195.0 370.0,300 Q 382.0,195.0 370.0,88 Z" fill="#E1F5EE" fill-opacity="0.45" stroke="#1D9E75" stroke-width="1.2"/>
+  <!-- 透镜主平面基准虚线 -->
+  <line x1="370.0" y1="82" x2="370.0" y2="302" stroke="#1D9E75" stroke-width="0.8" stroke-dasharray="4,3"/>
+  <!-- 凸透镜标准上下双向特征箭头 -->
+<polygon points="370.00,82.00 372.94,89.00 367.06,89.00" fill="#1D9E75"/>
+<polygon points="370.00,302.00 367.06,295.00 372.94,295.00" fill="#1D9E75"/>
+
+  <!-- 基准点与标记（统一在光轴下方 y0+21 排布，保持整齐） -->
+  <!-- 物方焦点 F -->
+  <line x1="230.0" y1="189.0" x2="230.0" y2="201.0" stroke="#1E1E1D" stroke-width="1.5"/>
+  <text x="230.0" y="217.0" text-anchor="middle" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#1E1E1D">F</text>
+
+  <!-- 像方焦点 F' -->
+  <line x1="510.0" y1="189.0" x2="510.0" y2="201.0" stroke="#1E1E1D" stroke-width="1.5"/>
+  <text x="510.0" y="217.0" text-anchor="middle" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#1E1E1D">F′</text>
+
+  <!-- 光心 O -->
+  <circle cx="370.0" cy="195.0" r="2.2" fill="#1E1E1D"/>
+  <text x="350.0" y="217.0" text-anchor="middle" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#5F5E5A">O</text>
+
+  <!-- 光线 ①：平行于主光轴（蓝色） -->
+  <!-- 入射实线 -->
+  <line x1="286.0" y1="159.0" x2="370.0" y2="159.0" stroke="#1B5C99" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="333.53,159.00 325.83,156.06 325.83,161.94" fill="#1B5C99"/>
+  <!-- 折射实线（过 F'） -->
+  <line x1="370.0" y1="159.0" x2="645.0" y2="229.7" stroke="#1B5C99" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="587.98,215.05 581.25,210.29 579.79,215.98" fill="#1B5C99"/>
+  <!-- 反向延长虚线（回溯交于 B'） -->
+  <line x1="370.0" y1="159.0" x2="154.0" y2="103.5" stroke="#1B5C99" stroke-width="1.3" stroke-dasharray="4,4"/>
+  <!-- 光线标号 ① -->
+  <text x="655.0" y="233.7" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1B5C99">①</text>
+
+  <!-- 光线 ②：通过光心 O（青绿色） -->
+  <!-- 入射段实线（含箭头） -->
+  <line x1="286.0" y1="159.0" x2="370.0" y2="195.0" stroke="#0F6E56" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="333.22,179.24 327.30,173.50 324.98,178.91" fill="#0F6E56"/>
+  <!-- 折射段实线（含箭头） -->
+  <line x1="370.0" y1="195.0" x2="600.0" y2="293.6" stroke="#0F6E56" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="488.54,245.80 482.62,240.07 480.30,245.47" fill="#0F6E56"/>
+  <!-- 反向延长虚线（回溯交于 B'） -->
+  <line x1="286.0" y1="159.0" x2="154.0" y2="102.4" stroke="#0F6E56" stroke-width="1.3" stroke-dasharray="4,4"/>
+  <!-- 光线标号 ② -->
+  <text x="608.0" y="297.6" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#0F6E56">②</text>
+
+  <!-- 光线 ③：沿物方焦点 F 方向（珊瑚橙色） -->
+  <!-- F 到物端 B 的对准基准虚线 -->
+  <line x1="230.0" y1="195.0" x2="286.0" y2="159.0" stroke="#D85A30" stroke-width="1.3" stroke-dasharray="3,3"/>
+  <!-- B 到透镜的入射实线（含箭头） -->
+  <line x1="286.0" y1="159.0" x2="370.0" y2="105.0" stroke="#D85A30" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="335.44,127.22 327.37,128.91 330.55,133.85" fill="#D85A30"/>
+  <!-- 经透镜平行主轴折射实线（含箭头） -->
+  <line x1="370.0" y1="105.0" x2="645.0" y2="105.0" stroke="#D85A30" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="525.10,105.00 517.40,102.06 517.40,107.94" fill="#D85A30"/>
+  <!-- 反向延长虚线（水平回溯交于 B'） -->
+  <line x1="370.0" y1="105.0" x2="154.0" y2="105.0" stroke="#D85A30" stroke-width="1.3" stroke-dasharray="4,4"/>
+  <!-- 光线标号 ③ -->
+  <text x="655.0" y="109.0" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#D85A30">③</text>
+
+  <!-- 物体 AB（实线粗箭头） -->
+  <line x1="286.0" y1="195.0" x2="286.0" y2="159.0" stroke="#042C53" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="286.00,159.00 289.36,167.00 282.64,167.00" fill="#042C53"/>
+  <text x="286.0" y="217.0" text-anchor="middle" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#042C53">A</text>
+  <text x="277.0" y="148.0" text-anchor="middle" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#042C53">B</text>
+
+  <!-- 虚像 A'B'（虚线粗箭头） -->
+  <line x1="160.0" y1="195.0" x2="160.0" y2="105.0" stroke="#A32D2D" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6,4"/>
+<polygon points="160.00,105.00 163.57,113.50 156.43,113.50" fill="#A32D2D"/>
+  <circle cx="160.0" cy="105.0" r="3.0" fill="#A32D2D"/>
+  <text x="160.0" y="217.0" text-anchor="middle" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#A32D2D">A′</text>
+  <text x="160.0" y="93.0" text-anchor="middle" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#A32D2D">B′（虚像）</text>
+
+  <!-- 底部图例胶囊栏 -->
+  <g transform="translate(45, 314)">
+    <rect x="0" y="0" width="590" height="26" rx="6" fill="#F1EFE8" fill-opacity="0.8" stroke="#E5E4DF" stroke-width="0.8"/>
+    <circle cx="20" cy="13" r="4" fill="#1B5C99"/>
+    <text x="30" y="17" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#5F5E5A">① 平行光轴折向 F′</text>
+    <circle cx="165" cy="13" r="4" fill="#0F6E56"/>
+    <text x="175" y="17" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#5F5E5A">② 过光心 O 方向不变</text>
+    <circle cx="310" cy="13" r="4" fill="#D85A30"/>
+    <text x="320" y="17" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#5F5E5A">③ 沿 F 方向折成平行光轴</text>
+    <circle cx="475" cy="13" r="4" fill="#A32D2D"/>
+    <text x="485" y="17" font-family="PingFang SC, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#A32D2D">A′B′ 正立放大虚像</text>
+  </g>
+</svg>

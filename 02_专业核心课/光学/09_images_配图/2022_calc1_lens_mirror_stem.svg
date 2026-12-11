@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340">
+  <rect x="2" y="2" width="676" height="336" rx="12" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="1.2"/>
+  <text x="340.0" y="26.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="500" fill="#1E1E1D" text-anchor="middle">凸透镜与平面镜组合系统结构示意图（题干原图）</text>
+  <line x1="50" y1="175.0" x2="620" y2="175.0" stroke="#888780" stroke-width="1.2"/>
+  <polygon points="620.0,175.0 612.0,177.5 612.0,172.5" fill="#888780"/>
+  <text x="625.0" y="179.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#888780" text-anchor="start">主光轴</text>
+  <line x1="120.0" y1="175.0" x2="120.0" y2="115.0" stroke="#378ADD" stroke-width="3"/>
+  <polygon points="120.0,115.0 123.5,124.0 116.5,124.0" fill="#378ADD"/>
+  <circle cx="120.0" cy="175.0" r="3" fill="#042C53"/>
+  <text x="112.0" y="191.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="500" fill="#042C53" text-anchor="end">A</text>
+  <text x="112.0" y="119.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="500" fill="#042C53" text-anchor="end">B</text>
+  <text x="120.0" y="101.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="500" fill="#1B5C99" text-anchor="middle">物体 AB</text>
+  <line x1="280.0" y1="70.0" x2="280.0" y2="250.0" stroke="#378ADD" stroke-width="2"/>
+  <polygon points="280.0,70.0 283.5,78.0 276.5,78.0" fill="#378ADD"/>
+  <polygon points="280.0,250.0 276.5,242.0 283.5,242.0" fill="#378ADD"/>
+  <circle cx="280.0" cy="175.0" r="3" fill="#042C53"/>
+  <text x="270.0" y="191.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="500" fill="#042C53" text-anchor="end">O</text>
+  <line x1="200.0" y1="171.0" x2="200.0" y2="179.0" stroke="#378ADD" stroke-width="1.5"/>
+  <line x1="360.0" y1="171.0" x2="360.0" y2="179.0" stroke="#378ADD" stroke-width="1.5"/>
+  <text x="200.0" y="191.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="500" fill="#1B5C99" text-anchor="middle">F</text>
+  <text x="360.0" y="191.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="500" fill="#1B5C99" text-anchor="middle">F'</text>
+  <text x="280.0" y="52.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="500" fill="#042C53" text-anchor="middle">凸透镜 L</text>
+  <text x="280.0" y="66.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#1B5C99" text-anchor="middle">(f = 5 cm)</text>
+  <line x1="520.0" y1="80.0" x2="520.0" y2="250.0" stroke="#2C2C2A" stroke-width="3"/>
+  <line x1="520.0" y1="88" x2="532.0" y2="98" stroke="#888780" stroke-width="1.5"/>
+  <line x1="520.0" y1="100" x2="532.0" y2="110" stroke="#888780" stroke-width="1.5"/>
+  <line x1="520.0" y1="112" x2="532.0" y2="122" stroke="#888780" stroke-width="1.5"/>
+  <line x1="520.0" y1="124" x2="532.0" y2="134" stroke="#888780" stroke-width="1.5"/>
+  <line x1="520.0" y1="136" x2="532.0" y2="146" stroke="#888780" stroke-width="1.5"/>
+  <line x1="520.0" y1="148" x2="532.0" y2="158" stroke="#888780" stroke-width="1.5"/>
+  <line x1="520.0" y1="160" x2="532.0" y2="170" stroke="#888780" stroke-width="1.5"/>
+  <line x1="520.0" y1="172" x2="532.0" y2="182" stroke="#888780" stroke-width="1.5"/>
+  <line x1="520.0" y1="184" x2="532.0" y2="194" stroke="#888780" stroke-width="1.5"/>
+  <line x1="520.0" y1="196" x2="532.0" y2="206" stroke="#888780" stroke-width="1.5"/>
+  <line x1="520.0" y1="208" x2="532.0" y2="218" stroke="#888780" stroke-width="1.5"/>
+  <line x1="520.0" y1="220" x2="532.0" y2="230" stroke="#888780" stroke-width="1.5"/>
+  <line x1="520.0" y1="232" x2="532.0" y2="242" stroke="#888780" stroke-width="1.5"/>
+  <line x1="520.0" y1="244" x2="532.0" y2="254" stroke="#888780" stroke-width="1.5"/>
+  <text x="520.0" y="68.0" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="500" fill="#2C2C2A" text-anchor="middle">平面镜 M</text>
+  <line x1="120.0" y1="180.0" x2="120.0" y2="184.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="187.0" x2="120.0" y2="191.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="194.0" x2="120.0" y2="198.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="201.0" x2="120.0" y2="205.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="208.0" x2="120.0" y2="212.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="215.0" x2="120.0" y2="219.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="222.0" x2="120.0" y2="226.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="229.0" x2="120.0" y2="233.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="236.0" x2="120.0" y2="240.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="243.0" x2="120.0" y2="247.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="250.0" x2="120.0" y2="254.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="257.0" x2="120.0" y2="261.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="264.0" x2="120.0" y2="268.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="271.0" x2="120.0" y2="275.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="278.0" x2="120.0" y2="282.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="285.0" x2="120.0" y2="289.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="292.0" x2="120.0" y2="296.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="299.0" x2="120.0" y2="300.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="280.0" y1="256.0" x2="280.0" y2="260.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="280.0" y1="263.0" x2="280.0" y2="267.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="280.0" y1="270.0" x2="280.0" y2="274.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="280.0" y1="277.0" x2="280.0" y2="281.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="280.0" y1="284.0" x2="280.0" y2="288.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="280.0" y1="291.0" x2="280.0" y2="295.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="280.0" y1="298.0" x2="280.0" y2="300.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="520.0" y1="256.0" x2="520.0" y2="260.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="520.0" y1="263.0" x2="520.0" y2="267.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="520.0" y1="270.0" x2="520.0" y2="274.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="520.0" y1="277.0" x2="520.0" y2="281.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="520.0" y1="284.0" x2="520.0" y2="288.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="520.0" y1="291.0" x2="520.0" y2="295.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="520.0" y1="298.0" x2="520.0" y2="300.0" stroke="#888780" stroke-width="1.0"/>
+  <line x1="120.0" y1="285.0" x2="280.0" y2="285.0" stroke="#888780" stroke-width="1.2"/>
+  <polygon points="120.0,285.0 126.0,282.8 126.0,287.2" fill="#888780"/>
+  <polygon points="280.0,285.0 274.0,287.2 274.0,282.8" fill="#888780"/>
+  <rect x="182.6" y="275.0" width="34.8" height="20.0" rx="4" fill="#FAF9F5" />
+  <text x="200.0" y="289.3" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="500" fill="#042C53" text-anchor="middle">10 cm</text>
+  <line x1="280.0" y1="285.0" x2="520.0" y2="285.0" stroke="#888780" stroke-width="1.2"/>
+  <polygon points="280.0,285.0 286.0,282.8 286.0,287.2" fill="#888780"/>
+  <polygon points="520.0,285.0 514.0,287.2 514.0,282.8" fill="#888780"/>
+  <rect x="382.6" y="275.0" width="34.8" height="20.0" rx="4" fill="#FAF9F5" />
+  <text x="400.0" y="289.3" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="500" fill="#042C53" text-anchor="middle">15 cm</text>
+</svg>

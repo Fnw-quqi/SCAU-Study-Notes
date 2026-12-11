@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 446" width="680" height="446">
+  <rect x="2" y="2" width="676" height="442" rx="12" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="1.2"/>
+  <text x="34" y="34" fill="#1E1E1D" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500">第二章·随堂01｜球形金鱼缸单球面折射成像实算光路</text>
+  <text x="34" y="54" fill="#5F5E5A" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">单球面折射：水 (n = 4/3) → 空气 (n&apos; = 1)｜实算像距 s&apos; = -36 cm，放大率 V = +1.6</text>
+  <circle cx="350.0" cy="190" r="130.0" fill="#F0F7FD" stroke="#378ADD" stroke-width="1.5"/>
+<g>
+  <rect x="328.5" y="76.0" width="83.0" height="18.0" rx="4.0" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.8"/>
+  <text x="370.0" y="85.0" fill="#042C53" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">水体 n = 4/3</text>
+</g>
+<g>
+  <rect x="91.7" y="76.0" width="76.7" height="18.0" rx="4.0" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="0.8"/>
+  <text x="130.0" y="85.0" fill="#5F5E5A" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">空气 n&apos; = 1</text>
+</g>
+  <line x1="40" y1="190" x2="640" y2="190" stroke="#888780" stroke-width="1.2" stroke-dasharray="6,4"/>
+<polygon points="640.00,190.00 634.00,192.70 634.00,187.30" fill="#888780" stroke="none"/>
+  <text x="645" y="194" fill="#888780" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">光轴</text>
+  <circle cx="220.0" cy="190" r="3" fill="#1E1E1D"/>
+<g>
+  <rect x="191.2" y="199.0" width="57.5" height="18.0" rx="4.0" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="0.8"/>
+  <text x="220.0" y="208.0" fill="#1E1E1D" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">V (缸壁)</text>
+</g>
+  <circle cx="350.0" cy="190" r="3" fill="#1E1E1D"/>
+<g>
+  <rect x="321.2" y="199.0" width="57.5" height="18.0" rx="4.0" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="0.8"/>
+  <text x="350.0" y="208.0" fill="#1E1E1D" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">C (球心)</text>
+</g>
+  <line x1="415.0" y1="166.0" x2="221.25218448455135" y2="172.0" stroke="#378ADD" stroke-width="1.8"/>
+<polygon points="318.13,169.00 324.53,165.88 324.71,171.72" fill="#378ADD" stroke="none"/>
+  <line x1="221.25218448455135" y1="172.0" x2="75.0" y2="184.96928123002962" stroke="#D85A30" stroke-width="1.8"/>
+<polygon points="140.81,179.13 147.03,175.65 147.55,181.47" fill="#D85A30" stroke="none"/>
+  <line x1="221.25218448455135" y1="172.0" x2="454.0" y2="151.6" stroke="#BA7517" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="415.0" y1="166.0" x2="224.52490286913502" y2="156.0" stroke="#378ADD" stroke-width="1.8"/>
+<polygon points="319.76,161.00 326.41,158.42 326.10,164.26" fill="#378ADD" stroke="none"/>
+  <line x1="224.52490286913502" y1="156.0" x2="75.0" y2="158.98756882764843" stroke="#D85A30" stroke-width="1.8"/>
+<polygon points="142.29,157.64 148.73,154.59 148.84,160.44" fill="#D85A30" stroke="none"/>
+  <line x1="224.52490286913502" y1="156.0" x2="454.0" y2="151.6" stroke="#BA7517" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="350.0" y1="190" x2="180.60861887333226" y2="144.1" stroke="#888780" stroke-width="1.0" stroke-dasharray="3,3"/>
+<g>
+  <rect x="155.6" y="129.9" width="30.0" height="17.0" rx="4.0" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="0.8"/>
+  <text x="170.6" y="138.1" fill="#5F5E5A" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle">法线</text>
+</g>
+<g transform="translate(66.0, 171.978425028839)">
+      <path d="M -16 -19.5 Q 2 -25.5 14 0 Q 2 25.5 -16 19.5" fill="none" stroke="#1E1E1D" stroke-width="1.5"/>
+      <ellipse cx="3" cy="0" rx="3.5" ry="13.5" fill="#378ADD" fill-opacity="0.35" stroke="#042C53" stroke-width="1.2"/>
+      <text x="-4" y="33.5" fill="#1E1E1D" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">观察者</text>
+    </g>
+  <line x1="415.0" y1="190" x2="415.0" y2="166.0" stroke="#378ADD" stroke-width="2.6"/>
+<polygon points="415.00,166.00 418.60,174.00 411.40,174.00" fill="#378ADD" stroke="none"/>
+  <circle cx="415.0" cy="166.0" r="3.2" fill="#E6F1FB" stroke="#378ADD" stroke-width="1.3"/>
+  <line x1="415.0" y1="166.0" x2="405.0" y2="134.0" stroke="#378ADD" stroke-width="0.8" stroke-dasharray="2,2"/>
+<g>
+  <rect x="327.5" y="122.0" width="79.5" height="18.0" rx="4.0" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.8"/>
+  <text x="405.0" y="131.0" fill="#042C53" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="end">P (离轴示意)</text>
+</g>
+  <line x1="454.0" y1="190" x2="454.0" y2="151.6" stroke="#BA7517" stroke-width="2.4" stroke-dasharray="5,3"/>
+<polygon points="454.00,151.60 457.60,159.60 450.40,159.60" fill="#BA7517" stroke="none"/>
+  <polygon points="449.0,151.6 454.0,146.6 459.0,151.6 454.0,156.6" fill="#FAEEDA" stroke="#BA7517" stroke-width="1.3"/>
+<g>
+  <rect x="462.0" y="132.6" width="63.9" height="18.0" rx="4.0" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8"/>
+  <text x="464.0" y="141.6" fill="#412402" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="start">P&apos; (虚像)</text>
+</g>
+  <line x1="220.0" y1="238" x2="350.0" y2="238" stroke="#888780" stroke-width="1.0"/>
+  <line x1="220.0" y1="234" x2="220.0" y2="242" stroke="#888780" stroke-width="1.0"/>
+  <line x1="350.0" y1="234" x2="350.0" y2="242" stroke="#888780" stroke-width="1.0"/>
+<g>
+  <rect x="251.3" y="227.0" width="67.4" height="18.0" rx="4.0" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="0.8"/>
+  <text x="285.0" y="236.0" fill="#5F5E5A" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">r = 20 cm</text>
+</g>
+  <line x1="220.0" y1="272" x2="415.0" y2="272" stroke="#378ADD" stroke-width="1.0"/>
+  <line x1="220.0" y1="268" x2="220.0" y2="276" stroke="#378ADD" stroke-width="1.0"/>
+  <line x1="415.0" y1="268" x2="415.0" y2="276" stroke="#378ADD" stroke-width="1.0"/>
+<g>
+  <rect x="269.6" y="261.0" width="95.8" height="18.0" rx="4.0" fill="#FAF9F5" stroke="#378ADD" stroke-width="0.8"/>
+  <text x="317.5" y="270.0" fill="#042C53" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">物距 s = 30 cm</text>
+</g>
+  <line x1="220.0" y1="350" x2="454.0" y2="350" stroke="#BA7517" stroke-width="1.0"/>
+  <line x1="220.0" y1="346" x2="220.0" y2="354" stroke="#BA7517" stroke-width="1.0"/>
+  <line x1="454.0" y1="346" x2="454.0" y2="354" stroke="#BA7517" stroke-width="1.0"/>
+<g>
+  <rect x="248.5" y="339.0" width="177.0" height="18.0" rx="4.0" fill="#FAF9F5" stroke="#BA7517" stroke-width="0.8"/>
+  <text x="337.0" y="348.0" fill="#412402" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">像距 |s&apos;| = 36 cm (深 6 cm)</text>
+</g>
+<g transform="translate(472, 28)">
+      <rect x="0" y="0" width="180" height="74" rx="8" fill="#FFFFFF" stroke="#BA7517" stroke-width="1.0"/>
+      <text x="12" y="20" fill="#412402" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">计算结论速查</text>
+      <text x="12" y="38" fill="#2C2C2A" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400">像距 s&apos; = -36 cm (前壁后36cm)</text>
+      <text x="12" y="53" fill="#2C2C2A" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400">横向放大率 V = +1.6 (正立)</text>
+      <text x="12" y="67" fill="#2C2C2A" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400">焦距 f = 80 cm, f&apos; = 60 cm</text>
+    </g>
+</svg>
