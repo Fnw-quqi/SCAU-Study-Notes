@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="630" viewBox="0 0 680 630">
+  <rect x="2" y="2" width="676" height="626" rx="12" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="1.2"/>
+  <text x="28" y="34" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="600" fill="#263238">有源负载差分放大电路的电流翻折</text>
+  <text x="28" y="59" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#68737A">差模输入下，T₂ 增流与 T₄ 少抽流在单端输出节点同向叠加</text>
+
+  <rect x="24" y="78" width="632" height="315" rx="10" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="1.1"/>
+  <text x="42" y="103" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="500" fill="#68737A">PMOS 差分对 · NMOS 镜像有源负载</text>
+  <text x="42" y="121" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="400" fill="#68737A">彩色箭头表示小信号电流增量方向</text>
+  <text x="42" y="140" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="400" fill="#68737A">衬底箭头：PMOS 向外，NMOS 向内</text>
+
+  <!-- Supply source and common PMOS source rail -->
+  <text x="286" y="119" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="500" fill="#263238">+VDD</text>
+  <line x1="272" y1="122" x2="272" y2="125" stroke="#263238" stroke-width="1.8"/>
+  <circle cx="272" cy="143" r="17" fill="#FAF9F5" stroke="#263238" stroke-width="1.8"/>
+  <line x1="272" y1="131" x2="272" y2="150" stroke="#D8A33F" stroke-width="2.3" stroke-linecap="round"/>
+  <polygon points="267,146 277,146 272,154" fill="#D8A33F"/>
+  <text x="298" y="147" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="500" fill="#263238">I</text>
+  <line x1="272" y1="160" x2="272" y2="170" stroke="#263238" stroke-width="1.8"/>
+  <line x1="180" y1="170" x2="365" y2="170" stroke="#263238" stroke-width="1.8"/>
+  <circle cx="272" cy="170" r="3.2" fill="#263238"/>
+  <line x1="180" y1="170" x2="180" y2="197" stroke="#263238" stroke-width="1.8"/>
+  <line x1="365" y1="170" x2="365" y2="197" stroke="#263238" stroke-width="1.8"/>
+
+  <!-- PMOS differential pair -->
+  <text x="155" y="193" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="600" fill="#263238">T₁</text>
+  <text x="344" y="193" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="600" fill="#263238">T₂</text>
+  <line x1="180" y1="197" x2="180" y2="242" stroke="#263238" stroke-width="2.1"/>
+  <line x1="365" y1="197" x2="365" y2="242" stroke="#263238" stroke-width="2.1"/>
+  <!-- MOSFET body arrows: PMOS outward, NMOS inward, matching Fig. P3.14 -->
+  <line x1="180" y1="220" x2="196" y2="220" stroke="#263238" stroke-width="1.5"/>
+  <polygon points="194,215 194,225 202,220" fill="#263238"/>
+  <line x1="365" y1="220" x2="349" y2="220" stroke="#263238" stroke-width="1.5"/>
+  <polygon points="351,215 351,225 343,220" fill="#263238"/>
+  <line x1="150" y1="199" x2="150" y2="240" stroke="#263238" stroke-width="1.8"/>
+  <line x1="395" y1="199" x2="395" y2="240" stroke="#263238" stroke-width="1.8"/>
+  <line x1="180" y1="242" x2="180" y2="266" stroke="#263238" stroke-width="1.8"/>
+  <line x1="365" y1="242" x2="365" y2="266" stroke="#263238" stroke-width="1.8"/>
+  <line x1="180" y1="266" x2="180" y2="296" stroke="#263238" stroke-width="1.8"/>
+  <line x1="365" y1="266" x2="365" y2="296" stroke="#263238" stroke-width="1.8"/>
+  <circle cx="365" cy="266" r="4.2" fill="#D86E59" stroke="#FAF9F5" stroke-width="1"/>
+  <line x1="365" y1="266" x2="430" y2="266" stroke="#263238" stroke-width="1.8"/>
+  <text x="438" y="271" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="500" fill="#263238">uO</text>
+
+  <!-- Inputs and PMOS gate bubbles -->
+  <text x="42" y="225" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="500" fill="#263238">uI₁</text>
+  <line x1="66" y1="220" x2="144" y2="220" stroke="#263238" stroke-width="1.7"/>
+  <circle cx="150" cy="220" r="5" fill="#FAF9F5" stroke="#263238" stroke-width="1.5"/>
+  <text x="520" y="225" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="500" fill="#263238">uI₂</text>
+  <line x1="401" y1="220" x2="508" y2="220" stroke="#263238" stroke-width="1.7"/>
+  <circle cx="395" cy="220" r="5" fill="#FAF9F5" stroke="#263238" stroke-width="1.5"/>
+
+  <!-- NMOS mirror load, T3 diode-connected and T4 output device -->
+  <line x1="180" y1="296" x2="215" y2="296" stroke="#263238" stroke-width="1.8"/>
+  <line x1="215" y1="296" x2="215" y2="323" stroke="#263238" stroke-width="1.8"/>
+  <line x1="180" y1="296" x2="180" y2="305" stroke="#263238" stroke-width="1.8"/>
+  <line x1="180" y1="305" x2="180" y2="346" stroke="#263238" stroke-width="2.1"/>
+  <line x1="215" y1="305" x2="215" y2="346" stroke="#263238" stroke-width="1.8"/>
+  <line x1="215" y1="323" x2="330" y2="323" stroke="#263238" stroke-width="1.8"/>
+  <circle cx="215" cy="323" r="3.5" fill="#263238" stroke="#FAF9F5" stroke-width="0.7"/>
+  <line x1="365" y1="296" x2="365" y2="305" stroke="#263238" stroke-width="1.8"/>
+  <line x1="365" y1="305" x2="365" y2="346" stroke="#263238" stroke-width="2.1"/>
+  <line x1="330" y1="305" x2="330" y2="346" stroke="#263238" stroke-width="1.8"/>
+  <line x1="330" y1="323" x2="330" y2="323" stroke="#263238" stroke-width="1.8"/>
+  <circle cx="330" cy="323" r="3.1" fill="#263238" stroke="#FAF9F5" stroke-width="0.7"/>
+  <text x="156" y="359" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="600" fill="#263238">T₃</text>
+  <text x="370" y="359" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="600" fill="#263238">T₄</text>
+  <line x1="180" y1="346" x2="180" y2="375" stroke="#263238" stroke-width="1.8"/>
+  <line x1="164" y1="324" x2="178" y2="324" stroke="#263238" stroke-width="1.5"/>
+  <polygon points="178,319 178,329 186,324" fill="#263238"/>
+  <line x1="365" y1="324" x2="381" y2="324" stroke="#263238" stroke-width="1.5"/>
+  <polygon points="367,319 367,329 359,324" fill="#263238"/>
+  <line x1="365" y1="346" x2="365" y2="375" stroke="#263238" stroke-width="1.8"/>
+  <line x1="180" y1="375" x2="365" y2="375" stroke="#263238" stroke-width="1.8"/>
+  <circle cx="272" cy="375" r="3.2" fill="#263238"/>
+  <line x1="272" y1="375" x2="272" y2="383" stroke="#263238" stroke-width="1.8"/>
+  <text x="286" y="389" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="500" fill="#263238">−VSS</text>
+
+  <!-- Incremental current arrows, all arrowheads are polygons -->
+  <line x1="225" y1="232" x2="225" y2="206" stroke="#3B78A1" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="220,210 230,210 225,201" fill="#3B78A1"/>
+  <line x1="385" y1="205" x2="385" y2="249" stroke="#D86E59" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="380,245 390,245 385,254" fill="#D86E59"/>
+  <line x1="202" y1="340" x2="202" y2="310" stroke="#3B78A1" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="197,314 207,314 202,305" fill="#3B78A1"/>
+  <line x1="410" y1="339" x2="410" y2="282" stroke="#279A94" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="405,286 415,286 410,277" fill="#279A94"/>
+
+  <!-- Output-node annotation -->
+  <text x="465" y="151" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="600" fill="#263238">输出节点 uO</text>
+  <line x1="465" y1="161" x2="635" y2="161" stroke="#E5E4DF" stroke-width="1"/>
+  <circle cx="472" cy="184" r="4" fill="#D86E59"/>
+  <text x="484" y="188" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="500" fill="#D86E59">T₂ 增流</text>
+  <text x="484" y="205" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="500" fill="#263238">+Δi<tspan baseline-shift="sub" font-size="9">D2</tspan></text>
+  <circle cx="472" cy="231" r="4" fill="#279A94"/>
+  <text x="484" y="235" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="500" fill="#279A94">T₄ 少抽走</text>
+  <text x="484" y="252" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="500" fill="#263238">−Δi<tspan baseline-shift="sub" font-size="9">D4</tspan> = +g<tspan baseline-shift="sub" font-size="8">m</tspan>Δu<tspan baseline-shift="sub" font-size="8">I</tspan>/2</text>
+  <rect x="458" y="263" width="184" height="120" rx="8" fill="#F2F6F8" stroke="#E5E4DF" stroke-width="1"/>
+  <text x="472" y="283" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="500" fill="#68737A">镜像支路</text>
+  <text x="472" y="302" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="400" fill="#263238">T₃ 栅漏相连</text>
+  <text x="472" y="319" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="400" fill="#263238">T₄ 栅极与 T₃ 相连</text>
+  <text x="472" y="338" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="400" fill="#263238">Δi<tspan baseline-shift="sub" font-size="8">D4</tspan> = Δi<tspan baseline-shift="sub" font-size="8">D3</tspan> = −g<tspan baseline-shift="sub" font-size="7.5">m</tspan>Δu<tspan baseline-shift="sub" font-size="7.5">I</tspan>/2</text>
+  <line x1="472" y1="349" x2="628" y2="349" stroke="#E5E4DF" stroke-width="1"/>
+  <text x="472" y="370" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="600" fill="#279A94">两项同向叠加 → g<tspan baseline-shift="sub" font-size="8">m</tspan>Δu<tspan baseline-shift="sub" font-size="8">I</tspan></text>
+
+  <!-- Norton short-circuit current -->
+  <rect x="30" y="404" width="620" height="75" rx="9" fill="#F2F6F8" stroke="#E5E4DF" stroke-width="1"/>
+  <text x="47" y="427" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="500" fill="#68737A">诺顿短路电流（按漏极电流增量列 KCL）</text>
+  <text x="47" y="451" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="500" fill="#263238">Δi<tspan baseline-shift="sub" font-size="9">sc</tspan> = Δi<tspan baseline-shift="sub" font-size="9">D2</tspan> − Δi<tspan baseline-shift="sub" font-size="9">D4</tspan></text>
+  <text x="47" y="471" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="500" fill="#263238">= +g<tspan baseline-shift="sub" font-size="9">m</tspan>Δu<tspan baseline-shift="sub" font-size="9">I</tspan>/2 − (−g<tspan baseline-shift="sub" font-size="9">m</tspan>Δu<tspan baseline-shift="sub" font-size="9">I</tspan>/2) = g<tspan baseline-shift="sub" font-size="9">m</tspan>Δu<tspan baseline-shift="sub" font-size="9">I</tspan></text>
+
+  <!-- Gain and output resistance -->
+  <rect x="30" y="489" width="620" height="116" rx="9" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="1.1"/>
+  <text x="47" y="513" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="500" fill="#68737A">空载输出电阻与电压增益</text>
+  <text x="47" y="541" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="500" fill="#263238">R<tspan baseline-shift="sub" font-size="10">o</tspan> ≈ r<tspan baseline-shift="sub" font-size="10">ds2</tspan> ∥ r<tspan baseline-shift="sub" font-size="10">ds4</tspan></text>
+  <text x="47" y="577" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="500" fill="#263238">A<tspan baseline-shift="sub" font-size="10">u</tspan> = Δu<tspan baseline-shift="sub" font-size="10">O</tspan> / Δu<tspan baseline-shift="sub" font-size="10">I</tspan> = g<tspan baseline-shift="sub" font-size="10">m</tspan>(r<tspan baseline-shift="sub" font-size="10">ds2</tspan> ∥ r<tspan baseline-shift="sub" font-size="10">ds4</tspan>) &gt; 0</text>
+  <text x="47" y="595" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="400" fill="#68737A">ΔuI = Δ(uI₁ − uI₂)，输入 uI₁ 为同相端</text>
+</svg>

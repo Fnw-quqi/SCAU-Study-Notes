@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="546" viewBox="0 0 680 546">
+<title>习题 8.12　单电源 OTL 准互补功放的半周电流路径</title>
+<rect x="2" y="2" width="676" height="542" rx="12" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="1.2"/>
+<text x="340" y="29" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">习题 8.12　单电源 OTL 准互补功放的半周电流路径</text>
+<rect x="18" y="42" width="644" height="34" rx="8" fill="#FAEEDA" stroke="none" stroke-width="1.2"/>
+<text x="72" y="64" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">静态调节</text>
+<text x="116.94" y="64" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">R</text>
+<text x="124.69" y="67" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">2</text>
+<text x="246.77" y="64" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">U</text>
+<text x="260.07" y="67" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">KQ</text>
+<text x="281.35" y="64" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle"> = U</text>
+<text x="302.64" y="67" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">CQ</text>
+<text x="323.54" y="64" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle"> = V</text>
+<text x="344.13" y="67" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">CC</text>
+<text x="384.18" y="64" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle"> / 2 = 12 V</text>
+<text x="566" y="64" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">电容 C 左正右负</text>
+<g transform="translate(18 120)">
+<rect x="0" y="-32" width="314" height="302" rx="10" fill="#FAF9F5" stroke="#378ADD" stroke-width="1.2"/>
+<rect x="1" y="-31" width="312" height="30" rx="9" fill="#E6F1FB" stroke="none" stroke-width="0"/>
+<text x="41" y="-12" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">正半周</text>
+<text x="86.94" y="-12" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">T</text>
+<text x="93.97" y="-9" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">1</text>
+<text x="104" y="-12" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">、</text>
+<text x="115.94" y="-12" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">T</text>
+<text x="122.97" y="-9" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">2</text>
+<text x="149" y="-12" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">导通</text>
+<text x="242" y="-12" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#1B5C99" stroke="none" stroke-width="0" text-anchor="middle">电源供电，C 充电</text>
+<path d="M96 66 V16 H191 M96 66 H127 M96 66 V107 M96 127 V134 M96 154 V188 M96 166 H127 M96 228 V246 M18 246 H191 M18 208 H72" fill="none" stroke="#2C2C2A" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="91" y="28.0" width="10" height="26" rx="0" fill="#FAF9F5" stroke="#BA7517" stroke-width="1.85"/>
+<text x="66.94" y="45" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">R</text>
+<text x="74.33" y="48" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">2</text>
+<rect x="91" y="76.0" width="10" height="22" rx="0" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.85"/>
+<text x="66.94" y="91" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">R</text>
+<text x="74.33" y="94" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">3</text>
+<path d="M96 107 V110 M87 110 h18 l-9 14 Z M87 124 h18 M96 124 v3" fill="none" stroke="#2C2C2A" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="66.94" y="121" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">D</text>
+<text x="74.33" y="124" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">1</text>
+<path d="M96 134 V137 M87 137 h18 l-9 14 Z M87 151 h18 M96 151 v3" fill="none" stroke="#2C2C2A" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="66.94" y="148" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">D</text>
+<text x="74.33" y="151" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">2</text>
+<path d="M72 194 v28" fill="none" stroke="#2C2C2A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M72 203 l24 -15 M72 213 l24 15" fill="none" stroke="#2C2C2A" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="94,227 82.66,224.39 86.69,217.95" fill="#2C2C2A" stroke="none" stroke-width="0"/>
+<text x="103.94" y="212" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">T</text>
+<text x="110.67" y="215" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">5</text>
+<rect x="34" y="203" width="24" height="10" rx="0" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.8"/>
+<text x="42.94" y="195" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">R</text>
+<text x="50.33" y="198" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">1</text>
+<circle cx="18" cy="208" r="3.6" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<circle cx="18" cy="246" r="3.6" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<text x="18" y="193" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">+</text>
+<text x="17.47" y="231" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">u</text>
+<text x="22.67" y="234" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">I</text>
+<text x="18" y="262" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">−</text>
+<circle cx="96" cy="66" r="3.2" fill="#2C2C2A" stroke="#2C2C2A" stroke-width="0"/>
+<circle cx="96" cy="166" r="3.2" fill="#2C2C2A" stroke="#2C2C2A" stroke-width="0"/>
+<circle cx="96" cy="246" r="3.2" fill="#2C2C2A" stroke="#2C2C2A" stroke-width="0"/>
+<path d="M213 16 H191 V66 M191 106 V126" fill="none" stroke="#1B5C99" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 46 H151 M151 86 H167" fill="none" stroke="#1B5C99" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 126 V166 M191 206 V246" fill="none" stroke="#888780" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 146 H151 M151 186 H167" fill="none" stroke="#888780" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M127 52 v28" fill="none" stroke="#1B5C99" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M127 61 l24 -15 M127 71 l24 15" fill="none" stroke="#1B5C99" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="149,85 137.66,82.39 141.69,75.95" fill="#1B5C99" stroke="none" stroke-width="0"/>
+<path d="M167 72 v28" fill="none" stroke="#1B5C99" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167 81 l24 -15 M167 91 l24 15" fill="none" stroke="#1B5C99" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="189,105 177.66,102.39 181.69,95.95" fill="#1B5C99" stroke="none" stroke-width="0"/>
+<path d="M127 152 v28" fill="none" stroke="#888780" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M127 161 l24 -15 M127 171 l24 15" fill="none" stroke="#888780" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="130,159 137.31,149.95 141.34,156.39" fill="#888780" stroke="none" stroke-width="0"/>
+<path d="M167 172 v28" fill="none" stroke="#888780" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167 181 l24 -15 M167 191 l24 15" fill="none" stroke="#888780" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="189,205 177.66,202.39 181.69,195.95" fill="#888780" stroke="none" stroke-width="0"/>
+<text x="145.94" y="69" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#1B5C99" stroke="none" stroke-width="0" text-anchor="middle">T</text>
+<text x="152.67" y="72" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#1B5C99" stroke="none" stroke-width="0" text-anchor="middle">1</text>
+<text x="207.94" y="88" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#1B5C99" stroke="none" stroke-width="0" text-anchor="middle">T</text>
+<text x="214.67" y="91" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#1B5C99" stroke="none" stroke-width="0" text-anchor="middle">2</text>
+<text x="145.94" y="169" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#888780" stroke="none" stroke-width="0" text-anchor="middle">T</text>
+<text x="152.67" y="172" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#888780" stroke="none" stroke-width="0" text-anchor="middle">3</text>
+<text x="207.94" y="189" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#888780" stroke="none" stroke-width="0" text-anchor="middle">T</text>
+<text x="214.67" y="192" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#888780" stroke="none" stroke-width="0" text-anchor="middle">4</text>
+<circle cx="191" cy="16" r="3.2" fill="#1B5C99" stroke="#1B5C99" stroke-width="0"/>
+<circle cx="191" cy="46" r="3.2" fill="#1B5C99" stroke="#1B5C99" stroke-width="0"/>
+<circle cx="191" cy="146" r="3.2" fill="#888780" stroke="#888780" stroke-width="0"/>
+<circle cx="191" cy="246" r="3.2" fill="#888780" stroke="#888780" stroke-width="0"/>
+<circle cx="213" cy="16" r="3.6" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<text x="233.88" y="20" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">+V</text>
+<text x="249.32" y="23" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">CC</text>
+<text x="276.45" y="20" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle"> = 24 V</text>
+<path d="M191 126 H226 M236 126 H269 V246" fill="none" stroke="#1B5C99" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M226 112 V140 M236 112 V140" fill="none" stroke="#1B5C99" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 246 H269" fill="none" stroke="#1B5C99" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 246 V252 M180 252 H202 M184 257 H198 M188 262 H194" fill="none" stroke="#2C2C2A" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="191" cy="246" r="3.2" fill="#1B5C99" stroke="#1B5C99" stroke-width="0"/>
+<circle cx="191" cy="126" r="3.2" fill="#BA7517" stroke="#BA7517" stroke-width="0"/>
+<text x="168" y="130" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">K</text>
+<text x="231" y="99" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#1B5C99" stroke="none" stroke-width="0" text-anchor="middle">C</text>
+<text x="214" y="115" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">+</text>
+<text x="248" y="115" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">−</text>
+<rect x="264" y="169.0" width="10" height="30" rx="0" fill="#FAF9F5" stroke="#1B5C99" stroke-width="1.85"/>
+<text x="240.64" y="178" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">R</text>
+<text x="248.33" y="181" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">L</text>
+<text x="244" y="198" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">8 Ω</text>
+<circle cx="269" cy="126" r="3.6" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<circle cx="269" cy="228" r="3.6" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<text x="292" y="130" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">+</text>
+<text x="292" y="232" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">−</text>
+<text x="287.72" y="188" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">u</text>
+<text x="295.67" y="191" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">O</text>
+<polygon points="191,38 187.00,28.00 195.00,28.00" fill="#1B5C99" stroke="none" stroke-width="0"/>
+<polygon points="218,126 208.00,130.00 208.00,122.00" fill="#1B5C99" stroke="none" stroke-width="0"/>
+<polygon points="269,158 265.00,148.00 273.00,148.00" fill="#1B5C99" stroke="none" stroke-width="0"/>
+<polygon points="269,219 265.00,209.00 273.00,209.00" fill="#1B5C99" stroke="none" stroke-width="0"/>
+<polygon points="218,246 228.00,242.00 228.00,250.00" fill="#1B5C99" stroke="none" stroke-width="0"/>
+</g>
+<g transform="translate(348 120)">
+<rect x="0" y="-32" width="314" height="302" rx="10" fill="#FAF9F5" stroke="#1D9E75" stroke-width="1.2"/>
+<rect x="1" y="-31" width="312" height="30" rx="9" fill="#E1F5EE" stroke="none" stroke-width="0"/>
+<text x="41" y="-12" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">负半周</text>
+<text x="86.94" y="-12" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">T</text>
+<text x="93.97" y="-9" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">3</text>
+<text x="104" y="-12" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">、</text>
+<text x="115.94" y="-12" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">T</text>
+<text x="122.97" y="-9" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">4</text>
+<text x="149" y="-12" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">导通</text>
+<text x="242" y="-12" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#0F6E56" stroke="none" stroke-width="0" text-anchor="middle">C 放电，向负载供电</text>
+<path d="M96 66 V16 H191 M96 66 H127 M96 66 V107 M96 127 V134 M96 154 V188 M96 166 H127 M96 228 V246 M18 246 H191 M18 208 H72" fill="none" stroke="#2C2C2A" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="91" y="28.0" width="10" height="26" rx="0" fill="#FAF9F5" stroke="#BA7517" stroke-width="1.85"/>
+<text x="66.94" y="45" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">R</text>
+<text x="74.33" y="48" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">2</text>
+<rect x="91" y="76.0" width="10" height="22" rx="0" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.85"/>
+<text x="66.94" y="91" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">R</text>
+<text x="74.33" y="94" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">3</text>
+<path d="M96 107 V110 M87 110 h18 l-9 14 Z M87 124 h18 M96 124 v3" fill="none" stroke="#2C2C2A" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="66.94" y="121" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">D</text>
+<text x="74.33" y="124" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">1</text>
+<path d="M96 134 V137 M87 137 h18 l-9 14 Z M87 151 h18 M96 151 v3" fill="none" stroke="#2C2C2A" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="66.94" y="148" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">D</text>
+<text x="74.33" y="151" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">2</text>
+<path d="M72 194 v28" fill="none" stroke="#2C2C2A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M72 203 l24 -15 M72 213 l24 15" fill="none" stroke="#2C2C2A" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="94,227 82.66,224.39 86.69,217.95" fill="#2C2C2A" stroke="none" stroke-width="0"/>
+<text x="103.94" y="212" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">T</text>
+<text x="110.67" y="215" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">5</text>
+<rect x="34" y="203" width="24" height="10" rx="0" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.8"/>
+<text x="42.94" y="195" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">R</text>
+<text x="50.33" y="198" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">1</text>
+<circle cx="18" cy="208" r="3.6" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<circle cx="18" cy="246" r="3.6" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<text x="18" y="193" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">+</text>
+<text x="17.47" y="231" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">u</text>
+<text x="22.67" y="234" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">I</text>
+<text x="18" y="262" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">−</text>
+<circle cx="96" cy="66" r="3.2" fill="#2C2C2A" stroke="#2C2C2A" stroke-width="0"/>
+<circle cx="96" cy="166" r="3.2" fill="#2C2C2A" stroke="#2C2C2A" stroke-width="0"/>
+<circle cx="96" cy="246" r="3.2" fill="#2C2C2A" stroke="#2C2C2A" stroke-width="0"/>
+<path d="M213 16 H191 V66 M191 106 V126" fill="none" stroke="#888780" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 46 H151 M151 86 H167" fill="none" stroke="#888780" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 126 V166 M191 206 V246" fill="none" stroke="#0F6E56" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 146 H151 M151 186 H167" fill="none" stroke="#0F6E56" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M127 52 v28" fill="none" stroke="#888780" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M127 61 l24 -15 M127 71 l24 15" fill="none" stroke="#888780" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="149,85 137.66,82.39 141.69,75.95" fill="#888780" stroke="none" stroke-width="0"/>
+<path d="M167 72 v28" fill="none" stroke="#888780" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167 81 l24 -15 M167 91 l24 15" fill="none" stroke="#888780" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="189,105 177.66,102.39 181.69,95.95" fill="#888780" stroke="none" stroke-width="0"/>
+<path d="M127 152 v28" fill="none" stroke="#0F6E56" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M127 161 l24 -15 M127 171 l24 15" fill="none" stroke="#0F6E56" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="130,159 137.31,149.95 141.34,156.39" fill="#0F6E56" stroke="none" stroke-width="0"/>
+<path d="M167 172 v28" fill="none" stroke="#0F6E56" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167 181 l24 -15 M167 191 l24 15" fill="none" stroke="#0F6E56" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="189,205 177.66,202.39 181.69,195.95" fill="#0F6E56" stroke="none" stroke-width="0"/>
+<text x="145.94" y="69" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#888780" stroke="none" stroke-width="0" text-anchor="middle">T</text>
+<text x="152.67" y="72" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#888780" stroke="none" stroke-width="0" text-anchor="middle">1</text>
+<text x="207.94" y="88" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#888780" stroke="none" stroke-width="0" text-anchor="middle">T</text>
+<text x="214.67" y="91" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#888780" stroke="none" stroke-width="0" text-anchor="middle">2</text>
+<text x="145.94" y="169" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#0F6E56" stroke="none" stroke-width="0" text-anchor="middle">T</text>
+<text x="152.67" y="172" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#0F6E56" stroke="none" stroke-width="0" text-anchor="middle">3</text>
+<text x="207.94" y="189" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#0F6E56" stroke="none" stroke-width="0" text-anchor="middle">T</text>
+<text x="214.67" y="192" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#0F6E56" stroke="none" stroke-width="0" text-anchor="middle">4</text>
+<circle cx="191" cy="16" r="3.2" fill="#888780" stroke="#888780" stroke-width="0"/>
+<circle cx="191" cy="46" r="3.2" fill="#888780" stroke="#888780" stroke-width="0"/>
+<circle cx="191" cy="146" r="3.2" fill="#0F6E56" stroke="#0F6E56" stroke-width="0"/>
+<circle cx="191" cy="246" r="3.2" fill="#0F6E56" stroke="#0F6E56" stroke-width="0"/>
+<circle cx="213" cy="16" r="3.6" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<text x="233.88" y="20" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">+V</text>
+<text x="249.32" y="23" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">CC</text>
+<text x="276.45" y="20" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle"> = 24 V</text>
+<path d="M191 126 H226 M236 126 H269 V246" fill="none" stroke="#0F6E56" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M226 112 V140 M236 112 V140" fill="none" stroke="#0F6E56" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 246 H269" fill="none" stroke="#0F6E56" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 246 V252 M180 252 H202 M184 257 H198 M188 262 H194" fill="none" stroke="#2C2C2A" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="191" cy="246" r="3.2" fill="#0F6E56" stroke="#0F6E56" stroke-width="0"/>
+<circle cx="191" cy="126" r="3.2" fill="#BA7517" stroke="#BA7517" stroke-width="0"/>
+<text x="168" y="130" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">K</text>
+<text x="231" y="99" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#0F6E56" stroke="none" stroke-width="0" text-anchor="middle">C</text>
+<text x="214" y="115" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">+</text>
+<text x="248" y="115" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#7A4A10" stroke="none" stroke-width="0" text-anchor="middle">−</text>
+<rect x="264" y="169.0" width="10" height="30" rx="0" fill="#FAF9F5" stroke="#0F6E56" stroke-width="1.85"/>
+<text x="240.64" y="178" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">R</text>
+<text x="248.33" y="181" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">L</text>
+<text x="244" y="198" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">8 Ω</text>
+<circle cx="269" cy="126" r="3.6" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<circle cx="269" cy="228" r="3.6" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<text x="292" y="130" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">+</text>
+<text x="292" y="232" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">−</text>
+<text x="287.72" y="188" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">u</text>
+<text x="295.67" y="191" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#2C2C2A" stroke="none" stroke-width="0" text-anchor="middle">O</text>
+<polygon points="200,126 210.00,122.00 210.00,130.00" fill="#0F6E56" stroke="none" stroke-width="0"/>
+<polygon points="191,235 187.00,225.00 195.00,225.00" fill="#0F6E56" stroke="none" stroke-width="0"/>
+<polygon points="241,246 231.00,250.00 231.00,242.00" fill="#0F6E56" stroke="none" stroke-width="0"/>
+<polygon points="269,207 273.00,217.00 265.00,217.00" fill="#0F6E56" stroke="none" stroke-width="0"/>
+<polygon points="269,139 273.00,149.00 265.00,149.00" fill="#0F6E56" stroke="none" stroke-width="0"/>
+</g>
+<rect x="18" y="402" width="644" height="54" rx="8" fill="#E6F1FB" stroke="none" stroke-width="1.2"/>
+<text x="84.71" y="423" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">|U</text>
+<text x="102.53" y="426" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">CES</text>
+<text x="132.82" y="423" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">| = 3 V</text>
+<text x="61.91" y="445" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">U</text>
+<text x="75.46" y="448" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">OM</text>
+<text x="128.55" y="445" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle"> = 12 − 3 = 9 V</text>
+<path d="M205 413 V445 M435 413 V445" fill="none" stroke="#378ADD" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="232.72" y="434" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">P</text>
+<text x="245.64" y="437" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">om</text>
+<text x="259.92" y="434" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle"> =</text>
+<text x="305.0" y="423" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">9²</text>
+<path d="M283.0 429 h44" fill="none" stroke="#042C53" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="305.0" y="444" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">2 × 8</text>
+<text x="381" y="434" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">≈ 5.06 W</text>
+<text x="470" y="434" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">η =</text>
+<text x="497.0" y="423" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">π</text>
+<path d="M488.0 429 h18" fill="none" stroke="#042C53" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="497.0" y="444" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">4</text>
+<text x="519" y="434" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">×</text>
+<text x="543.0" y="423" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">9</text>
+<path d="M531.0 429 h24" fill="none" stroke="#042C53" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="543.0" y="444" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">12</text>
+<text x="602" y="434" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#042C53" stroke="none" stroke-width="0" text-anchor="middle">≈ 58.9%</text>
+<rect x="18" y="468" width="644" height="54" rx="8" fill="#E1F5EE" stroke="none" stroke-width="1.2"/>
+<text x="67" y="490" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">选管</text>
+<text x="45.94" y="510" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">T</text>
+<text x="52.67" y="513" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">2</text>
+<text x="65" y="510" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">、</text>
+<text x="78.94" y="510" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">T</text>
+<text x="85.67" y="513" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">4</text>
+<path d="M108 479 V511 M290 479 V511 M454 479 V511" fill="none" stroke="#1D9E75" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="139.84" y="500" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">I</text>
+<text x="150.2" y="503" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">CM</text>
+<text x="164.36" y="500" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle"> ></text>
+<text x="196.0" y="489" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">12</text>
+<path d="M184.5 495 h23" fill="none" stroke="#04342C" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="196.0" y="510" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">8</text>
+<text x="247" y="500" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">= 1.5 A</text>
+<text x="327.7" y="500" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">U</text>
+<text x="355.91" y="503" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">(BR)CEO</text>
+<text x="400.22" y="500" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle"> > 24 V</text>
+<text x="477.84" y="500" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">P</text>
+<text x="490.73" y="503" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">CM</text>
+<text x="504.89" y="500" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle"> ></text>
+<text x="542.0" y="489" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">12²</text>
+<path d="M526.0 495 h32" fill="none" stroke="#04342C" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="542.0" y="510" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">8π²</text>
+<text x="607" y="500" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#04342C" stroke="none" stroke-width="0" text-anchor="middle">≈ 1.82 W</text>
+</svg>

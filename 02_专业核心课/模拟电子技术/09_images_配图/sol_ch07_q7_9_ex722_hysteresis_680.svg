@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="522" viewBox="0 0 680 522">
+<rect x="2" y="2" width="676" height="518" rx="12" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="1.2"/>
+<text x="22.00" y="33.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="500" fill="#1B5C99">例 7.2.2　从输入、输出波形反推滞回特性</text>
+<rect x="505" y="13" width="157" height="27" rx="13" fill="#E1F5EE" stroke="none" stroke-width="0"/>
+<text x="524.67" y="31.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="500" fill="#0F6E56">反相输入滞回比较器</text>
+<rect x="16" y="54" width="332" height="334" rx="10" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="1.2"/>
+<rect x="362" y="54" width="302" height="334" rx="10" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="1.2"/>
+<circle cx="41" cy="77" r="10" fill="#FAF9F5" stroke="#1B5C99" stroke-width="1.3"/>
+<text x="37.34" y="81.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="500" fill="#1B5C99">1</text>
+<text x="63.00" y="82.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="500" fill="#1B5C99">对齐两次翻转时刻</text>
+<circle cx="387" cy="77" r="10" fill="#FAF9F5" stroke="#0F6E56" stroke-width="1.3"/>
+<text x="383.34" y="81.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="500" fill="#0F6E56">2</text>
+<text x="409.00" y="82.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="500" fill="#0F6E56">电压传输特性</text>
+<text x="609.35" y="81.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="500" fill="#0F6E56">顺时针</text>
+<path d="M72.0 128.0H77.0 M81.0 128.0H86.0 M90.0 128.0H95.0 M99.0 128.0H104.0 M108.0 128.0H113.0 M117.0 128.0H122.0 M126.0 128.0H131.0 M135.0 128.0H140.0 M144.0 128.0H149.0 M153.0 128.0H158.0 M162.0 128.0H167.0 M171.0 128.0H176.0 M180.0 128.0H185.0 M189.0 128.0H194.0 M198.0 128.0H203.0 M207.0 128.0H212.0 M216.0 128.0H221.0 M225.0 128.0H230.0 M234.0 128.0H239.0 M243.0 128.0H248.0 M252.0 128.0H257.0 M261.0 128.0H266.0" fill="none" stroke="#BA7517" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="44.67" y="132.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#7A4A10">+3</text>
+<path d="M72.0 206.0H77.0 M81.0 206.0H86.0 M90.0 206.0H95.0 M99.0 206.0H104.0 M108.0 206.0H113.0 M117.0 206.0H122.0 M126.0 206.0H131.0 M135.0 206.0H140.0 M144.0 206.0H149.0 M153.0 206.0H158.0 M162.0 206.0H167.0 M171.0 206.0H176.0 M180.0 206.0H185.0 M189.0 206.0H194.0 M198.0 206.0H203.0 M207.0 206.0H212.0 M216.0 206.0H221.0 M225.0 206.0H230.0 M234.0 206.0H239.0 M243.0 206.0H248.0 M252.0 206.0H257.0 M261.0 206.0H266.0 M270.0 206.0H275.0 M279.0 206.0H284.0 M288.0 206.0H293.0 M297.0 206.0H302.0 M306.0 206.0H306.06" fill="none" stroke="#BA7517" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="44.67" y="210.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#7A4A10">−3</text>
+<path d="M108.33 128.0V132.0 M108.33 136.0V140.0 M108.33 144.0V148.0 M108.33 152.0V156.0 M108.33 160.0V164.0 M108.33 168.0V172.0 M108.33 176.0V180.0 M108.33 184.0V188.0 M108.33 192.0V196.0 M108.33 200.0V204.0 M108.33 208.0V212.0 M108.33 216.0V220.0 M108.33 224.0V228.0 M108.33 232.0V236.0 M108.33 240.0V244.0 M108.33 248.0V252.0 M108.33 256.0V260.0" fill="none" stroke="#BA7517" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M287.38 206.0V210.0 M287.38 214.0V218.0 M287.38 222.0V226.0 M287.38 230.0V234.0 M287.38 238.0V242.0 M287.38 246.0V250.0 M287.38 254.0V258.0" fill="none" stroke="#BA7517" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M72 231 V103 M72 167 H313" fill="none" stroke="#5C5C5A" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="72,98 75.52,106 68.48,106" fill="#5C5C5A"/>
+<polygon points="318,167 310,170.52 310,163.48" fill="#5C5C5A"/>
+<text x="36.98" y="105.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#5C5C5A">u</text>
+<text x="44.30" y="108.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#5C5C5A">I</text>
+<text x="48.01" y="105.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#5C5C5A">/V</text>
+<text x="51.68" y="171.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#5C5C5A">0</text>
+<text x="327.87" y="172.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#5C5C5A">t</text>
+<path d="M72 352 V250 M72 300 H313" fill="none" stroke="#5C5C5A" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="72,245 75.52,253 68.48,253" fill="#5C5C5A"/>
+<polygon points="318,300 310,303.52 310,296.48" fill="#5C5C5A"/>
+<text x="31.48" y="242.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#5C5C5A">u</text>
+<text x="38.80" y="245.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#5C5C5A">O</text>
+<text x="48.01" y="242.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#5C5C5A">/V</text>
+<text x="51.68" y="304.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#5C5C5A">0</text>
+<text x="327.87" y="305.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#5C5C5A">t</text>
+<path d="M72 228.75 C83.94 219.65 88.61 206 95.35 178.18 C98.47 164.53 101.58 143.6 108.33 128 C115.59 114.22 121.82 109.02 126.49 109.02 C135.32 109.02 139.47 115.0 142.58 128 C147.77 152.31 154.0 190.4 163.34 190.4 C173.72 190.4 175.8 145.55 184.1 128 C187.73 123.06 193.96 122.93 197.59 128.65 C201.23 133.72 201.75 150.23 208.49 150.23 C212.13 150.23 214.72 147.63 217.84 147.63 C220.95 147.63 224.58 152.96 227.7 152.96 C233.41 152.96 233.41 112.79 239.11 112.79 C245.34 112.79 248.97 125.53 255.2 138.66 C264.03 158.03 275.96 185.85 287.38 206 C290.49 211.07 293.61 214.19 296.2 216.92" fill="none" stroke="#1B5C99" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="108.33" cy="128" r="4" fill="#BA7517" stroke="#FAF9F5" stroke-width="1.2"/>
+<circle cx="287.38" cy="206" r="4" fill="#BA7517" stroke="#FAF9F5" stroke-width="1.2"/>
+<text x="123.33" y="244.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#7A4A10">t</text>
+<text x="127.59" y="247.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#7A4A10">1</text>
+<text x="261.35" y="244.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#7A4A10">t</text>
+<text x="265.61" y="247.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#7A4A10">2</text>
+<text x="44.67" y="264.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#0F6E56">+9</text>
+<text x="44.67" y="344.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#0F6E56">−9</text>
+<path d="M72.0 340.0H76.0 M80.0 340.0H84.0 M88.0 340.0H92.0 M96.0 340.0H100.0 M104.0 340.0H108.0" fill="none" stroke="#5C5C5A" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M72 260 H108.33 V340 H287.38 V260 H311.77" fill="none" stroke="#0F6E56" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="108.33,288 103.93,278 112.73,278" fill="#0F6E56"/>
+<polygon points="287.38,312 291.78,322 282.98,322" fill="#0F6E56"/>
+<text x="171.35" y="325.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="500" fill="#0F6E56">保持 −9 V</text>
+<text x="95.50" y="372.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#5C5C5A">中间波谷高于 −3 V，输出不翻转</text>
+<path d="M513 311 V103 M384 207 H639" fill="none" stroke="#5C5C5A" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="513,98 516.52,106 509.48,106" fill="#5C5C5A"/>
+<polygon points="644,207 636,210.52 636,203.48" fill="#5C5C5A"/>
+<text x="528.00" y="106.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#5C5C5A">u</text>
+<text x="535.32" y="109.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#5C5C5A">O</text>
+<text x="547.87" y="106.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#5C5C5A">/ V</text>
+<text x="614.31" y="191.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#5C5C5A">u</text>
+<text x="621.63" y="194.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#5C5C5A">I</text>
+<text x="628.67" y="191.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#5C5C5A">/ V</text>
+<text x="491.68" y="228.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#5C5C5A">0</text>
+<path d="M389 135 H576 V279 H450 V135 M576 279 H637" fill="none" stroke="#0F6E56" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="551,135 540,139.84 540,130.16" fill="#0F6E56"/>
+<polygon points="576,175 571.16,164 580.84,164" fill="#0F6E56"/>
+<polygon points="475,279 486,274.16 486,283.84" fill="#0F6E56"/>
+<polygon points="450,239 454.84,250 445.16,250" fill="#0F6E56"/>
+<text x="430.43" y="119.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#0F6E56">+U</text>
+<text x="448.05" y="122.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#0F6E56">Z</text>
+<text x="459.04" y="119.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#0F6E56">= +9 V</text>
+<text x="529.00" y="304.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#0F6E56">−U</text>
+<text x="546.63" y="307.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#0F6E56">Z</text>
+<text x="557.61" y="304.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#0F6E56">= −9 V</text>
+<text x="419.53" y="228.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="500" fill="#7A4A10">−3</text>
+<text x="591.00" y="228.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="500" fill="#7A4A10">+3</text>
+<text x="591.00" y="174.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#7A4A10">t</text>
+<text x="595.26" y="177.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#7A4A10">1</text>
+<text x="423.97" y="251.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#7A4A10">t</text>
+<text x="428.23" y="254.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#7A4A10">2</text>
+<rect x="376" y="320" width="274" height="55" rx="7" fill="#E1F5EE" stroke="none" stroke-width="0"/>
+<text x="390.00" y="341.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="500" fill="#7A4A10">t</text>
+<text x="394.98" y="344.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="500" fill="#7A4A10">1</text>
+<text x="418.00" y="341.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="500" fill="#0F6E56">U</text>
+<text x="428.04" y="344.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="500" fill="#0F6E56">T+</text>
+<text x="445.44" y="341.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="500" fill="#0F6E56">= +3 V</text>
+<text x="518.00" y="341.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#5C5C5A">输入上升，输出下跳</text>
+<text x="390.00" y="364.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="500" fill="#7A4A10">t</text>
+<text x="394.98" y="367.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="500" fill="#7A4A10">2</text>
+<text x="418.00" y="364.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="500" fill="#0F6E56">U</text>
+<text x="428.04" y="367.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="500" fill="#0F6E56">T−</text>
+<text x="445.44" y="364.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="500" fill="#0F6E56">= −3 V</text>
+<text x="518.00" y="364.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="400" fill="#5C5C5A">输入下降，输出上跳</text>
+<rect x="16" y="404" width="648" height="94" rx="10" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<circle cx="41" cy="427" r="10" fill="#FAF9F5" stroke="#7A4A10" stroke-width="1.3"/>
+<text x="37.34" y="431.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="500" fill="#7A4A10">3</text>
+<text x="63.00" y="432.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="500" fill="#7A4A10">两门限同时左移 1 V</text>
+<text x="34.00" y="455.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#7A4A10">新门限为 +2 V 和 −4 V</text>
+<text x="34.00" y="480.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#7A4A10">回差仍为 6 V</text>
+<path d="M246 419 V483" fill="none" stroke="#BA7517" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="268.00" y="432.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#7A4A10">R</text>
+<text x="278.04" y="435.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#7A4A10">1</text>
+<text x="288.42" y="432.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#7A4A10">: R</text>
+<text x="305.68" y="435.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#7A4A10">2</text>
+<text x="316.06" y="432.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#7A4A10">= 1 : 2</text>
+<text x="418.00" y="432.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#7A4A10">将 R</text>
+<text x="444.65" y="435.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#7A4A10">1</text>
+<text x="455.03" y="432.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="400" fill="#7A4A10">的接地端改接至 U</text>
+<text x="559.68" y="435.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="400" fill="#7A4A10">REF</text>
+<text x="268.00" y="473.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="500" fill="#7A4A10">(2/3) U</text>
+<text x="314.49" y="476.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="500" fill="#7A4A10">REF</text>
+<text x="341.31" y="473.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="500" fill="#7A4A10">= −1 V</text>
+<path d="M426 468 H458" fill="none" stroke="#7A4A10" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="463,468 455,471.52 455,464.48" fill="#7A4A10"/>
+<text x="487.00" y="473.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="500" fill="#7A4A10">U</text>
+<text x="498.48" y="476.30" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="500" fill="#7A4A10">REF</text>
+<text x="525.30" y="473.00" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="500" fill="#7A4A10">= −1.5 V</text>
+</svg>

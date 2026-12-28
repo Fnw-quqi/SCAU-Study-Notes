@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="850" viewBox="0 0 680 850">
+<rect x="2" y="2" width="676" height="846" rx="12" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="1.2"/>
+<text x="340" y="27" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" fill="#2C2C2A">单运放矩形波发生电路：阈值、充放电与波形</text>
+<text x="340" y="48" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#5C5C5A">习题 7.17 · D₁ 与 D₂ 分别选择 R₁、R₂；C = 0.01 μF，uO = ±12 V</text>
+<rect x="18" y="62" width="644" height="320" rx="10" fill="#FFFFFF" stroke="#D8D7D0" stroke-width="1.2"/>
+<text x="36" y="88" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500" fill="#2C2C2A">电路结构与两种充放电状态</text>
+<line x1="445" y1="99" x2="445" y2="366" stroke="#D8D7D0" stroke-width="1"/>
+<polygon points="225,145 225,255 326,200" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1.6"/>
+<text x="260" y="207" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" fill="#04342C">A</text>
+<text x="232" y="181" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500" fill="#04342C">+</text>
+<text x="232" y="235" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500" fill="#04342C">−</text>
+<line x1="95" y1="174" x2="225" y2="174" stroke="#5C5C5A" stroke-width="1.6"/>
+<circle cx="95" cy="174" r="3.5" fill="#1D9E75" stroke="none" stroke-width="1"/>
+<line x1="95" y1="174" x2="95" y2="127" stroke="#5C5C5A" stroke-width="1.6"/>
+<line x1="95" y1="127" x2="224" y2="127" stroke="#5C5C5A" stroke-width="1.6"/>
+<rect x="224" y="116" width="62" height="22" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1.2"/>
+<text x="255" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500" fill="#04342C">R</text>
+<line x1="286" y1="127" x2="399" y2="127" stroke="#5C5C5A" stroke-width="1.6"/>
+<line x1="399" y1="127" x2="399" y2="200" stroke="#5C5C5A" stroke-width="1.6"/>
+<line x1="95" y1="174" x2="95" y2="229" stroke="#5C5C5A" stroke-width="1.6"/>
+<rect x="84" y="229" width="22" height="48" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1.2"/>
+<text x="95" y="257" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500" fill="#04342C">R</text>
+<line x1="95" y1="277" x2="95" y2="302" stroke="#5C5C5A" stroke-width="1.6"/>
+<line x1="82" y1="302" x2="108" y2="302" stroke="#5C5C5A" stroke-width="1.5"/>
+<line x1="86" y1="307" x2="104" y2="307" stroke="#5C5C5A" stroke-width="1.5"/>
+<line x1="91" y1="312" x2="99" y2="312" stroke="#5C5C5A" stroke-width="1.5"/>
+<line x1="326" y1="200" x2="399" y2="200" stroke="#5C5C5A" stroke-width="1.7"/>
+<circle cx="399" cy="200" r="4" fill="#5C5C5A" stroke="none" stroke-width="1"/>
+<line x1="399" y1="200" x2="426" y2="200" stroke="#5C5C5A" stroke-width="1.6"/>
+<circle cx="431" cy="200" r="4" fill="#FFFFFF" stroke="#5C5C5A" stroke-width="1.4"/>
+<text x="431" y="185" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#1B5C99">uO</text>
+<line x1="145" y1="230" x2="225" y2="230" stroke="#5C5C5A" stroke-width="1.6"/>
+<circle cx="145" cy="230" r="3.5" fill="#1D9E75" stroke="none" stroke-width="1"/>
+<text x="125" y="220" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F6E56">uC</text>
+<line x1="145" y1="230" x2="145" y2="326" stroke="#5C5C5A" stroke-width="1.5"/>
+<line x1="132" y1="326" x2="158" y2="326" stroke="#5C5C5A" stroke-width="1.5"/>
+<line x1="132" y1="333" x2="158" y2="333" stroke="#5C5C5A" stroke-width="1.5"/>
+<line x1="145" y1="333" x2="145" y2="350" stroke="#5C5C5A" stroke-width="1.5"/>
+<line x1="132" y1="350" x2="158" y2="350" stroke="#5C5C5A" stroke-width="1.5"/>
+<line x1="136" y1="355" x2="154" y2="355" stroke="#5C5C5A" stroke-width="1.5"/>
+<line x1="140" y1="360" x2="150" y2="360" stroke="#5C5C5A" stroke-width="1.5"/>
+<text x="166" y="335" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500" fill="#2C2C2A">C</text>
+<line x1="145" y1="270" x2="177" y2="270" stroke="#5C5C5A" stroke-width="1.5"/>
+<rect x="177" y="260" width="52" height="20" rx="2" fill="#F1EFE8" stroke="#888780" stroke-width="1.1"/>
+<text x="203" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#2C2C2A">R₁</text>
+<line x1="229" y1="270" x2="249" y2="270" stroke="#5C5C5A" stroke-width="1.5"/>
+<polygon points="269,261 269,279 251,270" fill="#BA7517" stroke="#7A4A10" stroke-width="1"/>
+<line x1="249" y1="258" x2="249" y2="282" stroke="#7A4A10" stroke-width="1.7"/>
+<line x1="269" y1="270" x2="399" y2="270" stroke="#5C5C5A" stroke-width="1.5"/>
+<line x1="145" y1="314" x2="177" y2="314" stroke="#5C5C5A" stroke-width="1.5"/>
+<rect x="177" y="304" width="52" height="20" rx="2" fill="#F1EFE8" stroke="#888780" stroke-width="1.1"/>
+<text x="203" y="318" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#2C2C2A">R₂</text>
+<line x1="229" y1="314" x2="249" y2="314" stroke="#5C5C5A" stroke-width="1.5"/>
+<polygon points="251,305 251,323 269,314" fill="#639922" stroke="#3A6B10" stroke-width="1"/>
+<line x1="271" y1="302" x2="271" y2="326" stroke="#3A6B10" stroke-width="1.7"/>
+<line x1="271" y1="314" x2="399" y2="314" stroke="#5C5C5A" stroke-width="1.5"/>
+<line x1="399" y1="200" x2="399" y2="314" stroke="#5C5C5A" stroke-width="1.5"/>
+<circle cx="399" cy="270" r="3" fill="#5C5C5A" stroke="none" stroke-width="1"/>
+<circle cx="399" cy="314" r="3" fill="#5C5C5A" stroke="none" stroke-width="1"/>
+<text x="290" y="294" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#7A4A10">D₁ ←</text>
+<text x="290" y="338" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#3A6B10">D₂ →</text>
+<rect x="460" y="104" width="188" height="98" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1.2"/>
+<text x="476" y="128" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500" fill="#04342C">正反馈定阈值</text>
+<text x="476" y="153" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#04342C">uP = R/(R + R) · uO</text>
+<text x="476" y="178" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500" fill="#0F6E56">±UT = ±½ × 12 = ±6 V</text>
+<rect x="460" y="214" width="188" height="76" rx="7" fill="#EAF3DE" stroke="#639922" stroke-width="1.1"/>
+<text x="474" y="237" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500" fill="#173404">uO = +12 V</text>
+<text x="474" y="260" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#3A6B10">D₁ 导通 · 经 R₁ 快充</text>
+<text x="474" y="280" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#3A6B10">R₁ = 10 kΩ</text>
+<rect x="460" y="300" width="188" height="78" rx="7" fill="#FAEEDA" stroke="#BA7517" stroke-width="1.1"/>
+<text x="474" y="324" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500" fill="#412402">uO = −12 V</text>
+<text x="474" y="347" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#7A4A10">D₂ 导通 · 经 R₂ 慢放</text>
+<text x="474" y="367" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#7A4A10">R₂ = 20 kΩ</text>
+<rect x="18" y="396" width="644" height="430" rx="10" fill="#FFFFFF" stroke="#D8D7D0" stroke-width="1.2"/>
+<text x="36" y="423" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500" fill="#2C2C2A">同一时间轴上的输出与电容电压</text>
+<text x="36" y="446" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#5C5C5A">高电平持续 T₁，低电平持续 T₂ = 2T₁；触及 ±UT 时输出翻转</text>
+<line x1="290" y1="463" x2="290" y2="720" stroke="#D8D7D0" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="590" y1="463" x2="590" y2="720" stroke="#D8D7D0" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="48" y="480" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#1B5C99">uO (V)</text>
+<text x="83" y="503" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#1B5C99">+12 V</text>
+<text x="83" y="543" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#1B5C99">−12 V</text>
+<line x1="96" y1="499" x2="630" y2="499" stroke="#E5E4DF" stroke-width="1"/>
+<line x1="96" y1="539" x2="630" y2="539" stroke="#E5E4DF" stroke-width="1"/>
+<path d="M140,499 L290,499 L290,539 L590,539 L590,499 L630,499" fill="none" stroke="#378ADD" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="645" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F6E56">uC (V)</text>
+<text x="83" y="609" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F6E56">+6</text>
+<text x="83" y="692" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F6E56">−6</text>
+<line x1="96" y1="604" x2="630" y2="604" stroke="#1D9E75" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="96" y1="687" x2="630" y2="687" stroke="#1D9E75" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M140,687 C190,641 240,620 290,604 C390,634 490,677 590,687" fill="none" stroke="#1D9E75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="140" cy="687" r="4" fill="#FFFFFF" stroke="#1D9E75" stroke-width="1.6"/>
+<circle cx="290" cy="604" r="4" fill="#FFFFFF" stroke="#1D9E75" stroke-width="1.6"/>
+<circle cx="590" cy="687" r="4" fill="#FFFFFF" stroke="#1D9E75" stroke-width="1.6"/>
+<text x="304" y="580" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#0F6E56">uC = +UT：输出翻转</text>
+<text x="475" y="711" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#0F6E56">uC = −UT：输出翻转</text>
+<line x1="116" y1="729" x2="630" y2="729" stroke="#5C5C5A" stroke-width="1.3"/>
+<polygon points="636,729 627,724 627,734" fill="#5C5C5A" stroke="none" stroke-width="1"/>
+<line x1="140" y1="724" x2="140" y2="735" stroke="#5C5C5A" stroke-width="1.2"/>
+<line x1="290" y1="724" x2="290" y2="735" stroke="#5C5C5A" stroke-width="1.2"/>
+<line x1="590" y1="724" x2="590" y2="735" stroke="#5C5C5A" stroke-width="1.2"/>
+<text x="140" y="750" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#5C5C5A">0</text>
+<text x="290" y="750" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#5C5C5A">T₁</text>
+<text x="590" y="750" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#5C5C5A">T</text>
+<text x="216" y="774" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#1B5C99">T₁ ≈ 0.11 ms</text>
+<text x="440" y="774" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#0F6E56">T₂ ≈ 0.22 ms</text>
+<line x1="36" y1="785" x2="644" y2="785" stroke="#E5E4DF" stroke-width="1"/>
+<text x="36" y="810" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="500" fill="#2C2C2A">T₁ = R₁C ln 3; T₂ = R₂C ln 3; T = (R₁ + R₂)C ln 3 ≈ 0.33 ms</text>
+<text x="644" y="810" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#5C5C5A">D₁：快充　D₂：慢放</text>
+</svg>

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="574" viewBox="0 0 680 574">
+<rect x="2" y="2" width="676" height="570" rx="12" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="1.2"/>
+<text x="22" y="30" fill="#263238" font-family="Noto Sans CJK SC, Arial, sans-serif" font-size="15" font-weight="600">习题 3.8｜恒流源差分级：直流分流与交流等效</text>
+<text x="22" y="51" fill="#687782" font-family="Noto Sans CJK SC, Arial, sans-serif" font-size="11" font-weight="400">先用 T₃ 稳定尾电流，再分看共模与差模响应</text>
+<!-- left panel -->
+<rect x="16" y="68" width="318" height="450" rx="10" fill="#F1F6F8" stroke="#D7E3E8" stroke-width="1"/>
+<text x="30" y="92" fill="#2D6A9F" font-family="Noto Sans CJK SC, Arial, sans-serif" font-size="13" font-weight="600">① 直流偏置｜恒流源差分输入级</text>
+<!-- supply rails -->
+<path d="M35 112 H310 M35 347 H310" fill="none" stroke="#44545F" stroke-width="2"/>
+<circle cx="52" cy="112" r="3" fill="#44545F"/><circle cx="52" cy="347" r="3" fill="#44545F"/>
+<text x="57" y="116" fill="#263238" font-family="Arial, sans-serif" font-size="11" font-weight="500">+VCC</text>
+<text x="57" y="343" fill="#263238" font-family="Arial, sans-serif" font-size="11" font-weight="500">−VEE</text>
+<!-- Q1: NPN -->
+<path d="M101 112 V145 M101 145 L88 158 M101 145 L114 158 M88 158 V184 M88 184 L101 198 M101 198 V220 M101 184 L112 195" fill="none" stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="108,191 116,198 106,199" fill="#2A9D8F"/>
+<path d="M37 171 H88" fill="none" stroke="#2D6A9F" stroke-width="2"/>
+<circle cx="37" cy="171" r="3" fill="#2D6A9F"/>
+<text x="30" y="158" fill="#2D6A9F" font-family="Arial, sans-serif" font-size="11" font-weight="600">+uᵢ</text>
+<text x="72" y="151" fill="#263238" font-family="Arial, sans-serif" font-size="11" font-weight="600">T₁</text>
+<text x="73" y="208" fill="#2A9D8F" font-family="Arial, sans-serif" font-size="11" font-weight="500">I_EQ1</text>
+<path d="M120 157 V187" fill="none" stroke="#2A9D8F" stroke-width="1.7"/>
+<polygon points="116,183 120,191 124,183" fill="#2A9D8F"/>
+<!-- Q2: NPN -->
+<path d="M186 112 V145 M186 145 L173 158 M186 145 L199 158 M173 158 V184 M173 184 L186 198 M186 198 V220 M186 184 L197 195" fill="none" stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="193,191 201,198 191,199" fill="#2A9D8F"/>
+<path d="M248 171 H173" fill="none" stroke="#2D6A9F" stroke-width="2"/>
+<circle cx="248" cy="171" r="3" fill="#2D6A9F"/>
+<text x="253" y="175" fill="#2D6A9F" font-family="Arial, sans-serif" font-size="11" font-weight="600">−uᵢ</text>
+<text x="203" y="151" fill="#263238" font-family="Arial, sans-serif" font-size="11" font-weight="600">T₂</text>
+<!-- R2 and output -->
+<path d="M186 112 V124 M186 142 V151" fill="none" stroke="#263238" stroke-width="1.8"/>
+<path d="M186 124 l-6 3 12 5-12 5 12 5-6 3" fill="none" stroke="#E6A23C" stroke-width="2" stroke-linejoin="round"/>
+<text x="197" y="138" fill="#9A671D" font-family="Arial, sans-serif" font-size="11" font-weight="500">R₂</text>
+<path d="M186 151 H238" fill="none" stroke="#263238" stroke-width="1.6"/>
+<circle cx="186" cy="151" r="3.2" fill="#E6A23C"/>
+<text x="239" y="155" fill="#263238" font-family="Arial, sans-serif" font-size="11" font-weight="500">uₒ₁</text>
+<path d="M211 158 V184" fill="none" stroke="#2A9D8F" stroke-width="1.7"/>
+<polygon points="207,180 211,188 215,180" fill="#2A9D8F"/>
+<text x="217" y="208" fill="#2A9D8F" font-family="Arial, sans-serif" font-size="11" font-weight="500">I_EQ2</text>
+<!-- tied emitters and T3 tail -->
+<path d="M101 220 H186 M143 220 V241" fill="none" stroke="#263238" stroke-width="2"/>
+<circle cx="143" cy="220" r="3.2" fill="#263238"/>
+<path d="M143 241 H147 V251 M133 263 V285 M133 264 L147 251 M133 284 L147 298 L131 309" fill="none" stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="141,301 133,308 143,311" fill="#2A9D8F"/>
+<text x="104" y="277" fill="#263238" font-family="Arial, sans-serif" font-size="11" font-weight="600">T₃</text>
+<!-- R1 -->
+<path d="M131 309 V315 M131 333 V347" fill="none" stroke="#263238" stroke-width="1.8"/>
+<path d="M131 315 l-6 3 12 5-12 5 12 5-6 3" fill="none" stroke="#E6A23C" stroke-width="2" stroke-linejoin="round"/>
+<text x="105" y="332" fill="#9A671D" font-family="Arial, sans-serif" font-size="11" font-weight="500">R₁</text>
+<!-- tail current -->
+<path d="M158 228 V245" fill="none" stroke="#2A9D8F" stroke-width="1.8"/>
+<polygon points="154,241 158,249 162,241" fill="#2A9D8F"/>
+<text x="165" y="240" fill="#2A9D8F" font-family="Arial, sans-serif" font-size="11" font-weight="500">I_EQ</text>
+<!-- divider R3/R4, T3 base -->
+<path d="M278 112 V132 M278 151 V292 M278 326 V347" fill="none" stroke="#263238" stroke-width="1.7"/>
+<path d="M278 132 l-6 3 12 5-12 5 12 5-6 3" fill="none" stroke="#E6A23C" stroke-width="2" stroke-linejoin="round"/>
+<text x="288" y="147" fill="#9A671D" font-family="Arial, sans-serif" font-size="11" font-weight="500">R₃</text>
+<path d="M278 292 l-6 3 12 5-12 5 12 5-6 3" fill="none" stroke="#E6A23C" stroke-width="2" stroke-linejoin="round"/>
+<text x="288" y="307" fill="#9A671D" font-family="Arial, sans-serif" font-size="11" font-weight="500">R₄</text>
+<path d="M133 275 H278 V260" fill="none" stroke="#263238" stroke-width="1.8"/>
+<circle cx="278" cy="260" r="3.3" fill="#2D6A9F"/>
+<text x="222" y="251" fill="#2D6A9F" font-family="Arial, sans-serif" font-size="11" font-weight="500">V_B,ref</text>
+<path d="M298 161 V190" fill="none" stroke="#E6A23C" stroke-width="1.6"/>
+<polygon points="294,186 298,194 302,186" fill="#E6A23C"/>
+<text x="258" y="207" fill="#9A671D" font-family="Arial, sans-serif" font-size="11" font-weight="500">I_ref</text>
+<!-- left explanatory formulas -->
+<rect x="28" y="365" width="294" height="61" rx="8" fill="#FFFFFF" stroke="#D7E3E8" stroke-width="1"/>
+<text x="42" y="386" fill="#263238" font-family="Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="500">R₃、R₄ 分压设定 T₃ 基极参考电位</text>
+<text x="42" y="407" fill="#687782" font-family="Noto Sans CJK SC, Arial, sans-serif" font-size="11" font-weight="400">T₃ + R₁ 形成尾部恒流源，I_EQ 为总尾电流</text>
+<rect x="28" y="438" width="294" height="61" rx="8" fill="#E6F2EF" stroke="#B8D9D1" stroke-width="1"/>
+<text x="42" y="462" fill="#187A70" font-family="Arial, sans-serif" font-size="14" font-weight="600">I_EQ1 = I_EQ2 = I_EQ / 2</text>
+<text x="42" y="484" fill="#435C59" font-family="Noto Sans CJK SC, Arial, sans-serif" font-size="11" font-weight="400">对称差分对｜静态总尾电流均分</text>
+<!-- right panel -->
+<rect x="346" y="68" width="318" height="450" rx="10" fill="#FBF5E9" stroke="#E9DDC6" stroke-width="1"/>
+<text x="360" y="92" fill="#9A671D" font-family="Noto Sans CJK SC, Arial, sans-serif" font-size="13" font-weight="600">② 交流微变｜共模抑制与差模增益</text>
+<text x="360" y="113" fill="#263238" font-family="Noto Sans CJK SC, Arial, sans-serif" font-size="11" font-weight="600">共模半电路｜两输入同相 u_ic</text>
+<!-- common mode AC ground/load -->
+<path d="M407 143 H431 M431 143 H467 M467 143 V158 M467 191 V207 H552" fill="none" stroke="#263238" stroke-width="1.6"/>
+<circle cx="407" cy="143" r="11" fill="#FFFFFF" stroke="#2D6A9F" stroke-width="1.7"/>
+<text x="403" y="147" fill="#2D6A9F" font-family="Arial, sans-serif" font-size="11" font-weight="600">~</text>
+<path d="M396 143 H386 V158 M378 159 H394 M381 163 H391 M384 167 H388" fill="none" stroke="#687782" stroke-width="1.3"/><text x="360" y="130" fill="#2D6A9F" font-family="Arial, sans-serif" font-size="11" font-weight="500">u_ic</text>
+<!-- rbe -->
+<path d="M467 158 l-5 3 10 5-10 5 10 5-10 5 5 3" fill="none" stroke="#2D6A9F" stroke-width="2" stroke-linejoin="round"/>
+<text x="437" y="153" fill="#2D6A9F" font-family="Arial, sans-serif" font-size="11" font-weight="500">r_be</text>
+<circle cx="467" cy="207" r="3" fill="#263238"/>
+<!-- collector load branch --><path d="M542 120 H562 M545 124 H559 M549 128 H555 M552 128 V133" fill="none" stroke="#687782" stroke-width="1.3"/>
+<path d="M552 133 V139 M552 167 V177" fill="none" stroke="#263238" stroke-width="1.6"/>
+<path d="M552 139 l-6 3 12 5-12 5 12 5-6 3" fill="none" stroke="#E6A23C" stroke-width="2" stroke-linejoin="round"/>
+<text x="565" y="158" fill="#9A671D" font-family="Arial, sans-serif" font-size="11" font-weight="500">R₂∥R_i2</text>
+<path d="M552 177 V190" fill="none" stroke="#263238" stroke-width="1.6"/>
+<circle cx="552" cy="198" r="13" fill="#FFFFFF" stroke="#D96C5F" stroke-width="1.8"/>
+<path d="M552 189 V202" fill="none" stroke="#D96C5F" stroke-width="1.6"/>
+<polygon points="548,199 552,207 556,199" fill="#D96C5F"/>
+<text x="570" y="202" fill="#A54F46" font-family="Arial, sans-serif" font-size="11" font-weight="500">βi_b</text>
+<path d="M552 211 V219" fill="none" stroke="#263238" stroke-width="1.6"/>
+<!-- emitter resistance -->
+<path d="M552 219 l-6 3 12 5-12 5 12 5-6 3 M552 240 V250" fill="none" stroke="#E6A23C" stroke-width="2" stroke-linejoin="round"/>
+<text x="566" y="235" fill="#9A671D" font-family="Arial, sans-serif" font-size="11" font-weight="500">2r_ce</text>
+<path d="M542 251 H562 M545 255 H559 M549 259 H555" fill="none" stroke="#687782" stroke-width="1.3"/>
+<text x="570" y="258" fill="#687782" font-family="Noto Sans CJK SC, Arial, sans-serif" font-size="11" font-weight="400">交流地</text>
+<path d="M552 133 H610" fill="none" stroke="#263238" stroke-width="1.5"/>
+<circle cx="552" cy="133" r="3" fill="#263238"/>
+<text x="612" y="137" fill="#263238" font-family="Arial, sans-serif" font-size="11" font-weight="500">u_oc</text>
+<!-- common formula -->
+<rect x="359" y="270" width="292" height="53" rx="7" fill="#FFFFFF" stroke="#E9DDC6" stroke-width="1"/>
+<text x="371" y="291" fill="#263238" font-family="Arial, sans-serif" font-size="11" font-weight="500">A_uc = −β(R₂∥R_i2) / [r_be + (1+β)·2r_ce]</text>
+<text x="371" y="311" fill="#187A70" font-family="Arial, sans-serif" font-size="12" font-weight="600">2r_ce → ∞  ⇒  A_uc → 0</text>
+<!-- differential half circuit -->
+<text x="360" y="347" fill="#263238" font-family="Noto Sans CJK SC, Arial, sans-serif" font-size="11" font-weight="600">差模半电路｜对称时发射极为交流地</text>
+<path d="M405 390 H435 M435 390 V404 M435 424 V438 M435 438 H550" fill="none" stroke="#263238" stroke-width="1.5"/>
+<path d="M395 390 V409 M387 410 H403 M390 414 H400 M393 418 H397" fill="none" stroke="#687782" stroke-width="1.2"/><circle cx="405" cy="390" r="10" fill="#FFFFFF" stroke="#2D6A9F" stroke-width="1.6"/>
+<text x="400" y="394" fill="#2D6A9F" font-family="Arial, sans-serif" font-size="11" font-weight="600">~</text>
+<text x="392" y="393" text-anchor="end" fill="#2D6A9F" font-family="Arial, sans-serif" font-size="11" font-weight="500">−u_id/2</text>
+<path d="M435 404 l-5 3 10 4-10 4 10 4-5 3" fill="none" stroke="#2D6A9F" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="444" y="419" fill="#2D6A9F" font-family="Arial, sans-serif" font-size="11" font-weight="500">r_be2</text>
+<path d="M540 370 H560 M543 374 H557 M547 378 H553 M550 378 V379 M550 407 V418" fill="none" stroke="#687782" stroke-width="1.3"/>
+<path d="M550 379 l-6 3 12 5-12 5 12 5-6 3" fill="none" stroke="#E6A23C" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="562" y="396" fill="#9A671D" font-family="Arial, sans-serif" font-size="11" font-weight="500">R₂∥R_i2</text>
+<path d="M550 418 V425" fill="none" stroke="#263238" stroke-width="1.5"/>
+<circle cx="550" cy="438" r="12" fill="#FFFFFF" stroke="#D96C5F" stroke-width="1.7"/>
+<path d="M550 429 V442" fill="none" stroke="#D96C5F" stroke-width="1.5"/>
+<polygon points="546,439 550,447 554,439" fill="#D96C5F"/>
+<path d="M550 450 V458 M540 459 H560 M543 463 H557 M547 467 H553" fill="none" stroke="#687782" stroke-width="1.3"/>
+<text x="565" y="443" fill="#A54F46" font-family="Arial, sans-serif" font-size="11" font-weight="500">β₂i_b2</text>
+<path d="M550 418 H562" fill="none" stroke="#263238" stroke-width="1.5"/><circle cx="550" cy="418" r="2.8" fill="#263238"/><text x="565" y="422" fill="#263238" font-family="Arial, sans-serif" font-size="11" font-weight="500">u_o1</text>
+<!-- differential formulas -->
+<rect x="359" y="473" width="292" height="39" rx="7" fill="#E6F2EF" stroke="#B8D9D1" stroke-width="1"/>
+<text x="371" y="490" fill="#187A70" font-family="Arial, sans-serif" font-size="11" font-weight="600">A_ud = β₂(R₂∥R_i2)/(r_be1+r_be2)</text>
+<text x="371" y="505" fill="#187A70" font-family="Arial, sans-serif" font-size="11" font-weight="500">对称时 = β₂(R₂∥R_i2)/(2r_be1)</text>
+<text x="22" y="540" fill="#687782" font-family="Noto Sans CJK SC, Arial, sans-serif" font-size="11" font-weight="400">差模时 T₃ 的交流通路近似开路，直流设定网络不进入差模增益</text>
+</svg>

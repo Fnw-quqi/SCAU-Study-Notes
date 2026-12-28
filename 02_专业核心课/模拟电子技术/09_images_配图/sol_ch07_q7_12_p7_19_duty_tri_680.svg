@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="780" viewBox="0 0 680 780">
+<title>图 P7.19 占空比可调的矩形波与三角波</title>
+<desc>高电平时 D2 经电位器下段向积分器送入电流，三角波下降。低电平时电流经上段和 D1 流出，三角波上升。示例中下段与上段电阻比为 3 比 2。</desc>
+<rect x="2" y="2" width="676" height="776" rx="12" fill="#FAF9F5" stroke="#E5E4DF" stroke-width="1.2"/>
+<rect x="18" y="18" width="644" height="36" rx="7" fill="#F1EFE8" stroke="none" stroke-width="0"/>
+<text x="32" y="41" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#2C2C2A">图 P7.19   占空比可调的矩形波与三角波</text>
+<text x="357.471" y="40" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">R</text>
+<text x="370.554" y="43.5" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">w1</text>
+<path d="M389 31l-6 5 6 5 M396 31l-6 5 6 5" fill="none" stroke="#2C2C2A" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="406.471" y="40" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">R</text>
+<text x="419.554" y="43.5" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">w2</text>
+<path d="M466 27v18" fill="none" stroke="#E5E4DF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="529.104" y="40.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">u</text>
+<text x="538.245" y="44.45" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">w</text>
+<text x="551.334" y="40.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">≈</text>
+<text x="565.252" y="40.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">α</text>
+<text x="579.222" y="40.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">u</text>
+<text x="591.729" y="44.45" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">O1</text>
+<path d="M30 164V139H99 M99 195H73V287H616V167 M73 245H259V167 M194 167H338V251H284V167" fill="none" stroke="#2C2C2A" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 164h20 M24 168h12 M28 172h4" fill="none" stroke="#2C2C2A" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="99,111 194,167 99,223" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="111" y="144" font-family="sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#2C2C2A">−</text>
+<text x="111" y="200" font-family="sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#2C2C2A">+</text>
+<text x="129.442" y="172" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">A</text>
+<text x="138.502" y="175.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">1</text>
+<rect x="47" y="134" width="30" height="10" rx="0" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<text x="58.442" y="120" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">R</text>
+<text x="67.554" y="123.5" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">3</text>
+<rect x="146" y="240" width="30" height="10" rx="0" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<text x="157.442" y="225" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">R</text>
+<text x="166.554" y="228.5" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">1</text>
+<rect x="146" y="282" width="30" height="10" rx="0" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<text x="157.442" y="269" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">R</text>
+<text x="166.554" y="272.5" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">2</text>
+<rect x="210" y="162" width="30" height="10" rx="0" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<text x="221.442" y="147" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">R</text>
+<text x="230.554" y="150.5" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">4</text>
+<circle cx="73" cy="245" r="3.1" fill="#2C2C2A"/>
+<circle cx="259" cy="167" r="3.1" fill="#2C2C2A"/>
+<circle cx="284" cy="167" r="3.1" fill="#2C2C2A"/>
+<circle cx="284" cy="251" r="3.1" fill="#2C2C2A"/>
+<text x="276.163" y="146" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">u</text>
+<text x="288.67" y="149.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">O1</text>
+<polygon points="273,191 295,191 284,211" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.9" stroke-linejoin="round"/>
+<polygon points="273,231 295,231 284,211" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M272 207v4h24v4" fill="none" stroke="#2C2C2A" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M284 251v12" fill="none" stroke="#2C2C2A" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M274 263h20 M278 267h12 M282 271h4" fill="none" stroke="#2C2C2A" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="333" y="188" width="10" height="44" rx="0" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<text x="330.471" y="272" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">R</text>
+<text x="343.554" y="275.5" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">w1</text>
+<path d="M371 214 L355.00 214.00" fill="none" stroke="#2C2C2A" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="344,214 355.00,210.50 355.00,217.50" fill="#2C2C2A" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="362.529" y="241" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">u</text>
+<text x="371.392" y="244.5" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">w</text>
+<path d="M371 214V92H449V108" fill="none" stroke="#1D9E75" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="418,81 398,92 418,103" fill="#E1F5EE" stroke="#1D9E75" stroke-width="2.1" stroke-linejoin="round"/>
+<path d="M398 79v26" fill="none" stroke="#1D9E75" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M371 130 L371.00 150.00" fill="none" stroke="#1D9E75" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="371,160 367.00,150.00 375.00,150.00" fill="#1D9E75" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="373.442" y="75" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#04342C">D</text>
+<text x="382.915" y="78.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#04342C">1</text>
+<path d="M371 214H449V188" fill="none" stroke="#378ADD" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="398,203 418,214 398,225" fill="#E6F1FB" stroke="#378ADD" stroke-width="2.1" stroke-linejoin="round"/>
+<path d="M418 201v26" fill="none" stroke="#378ADD" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M422 214 L432.00 214.00" fill="none" stroke="#378ADD" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="442,214 432.00,218.00 432.00,210.00" fill="#378ADD" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="404.442" y="244" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#042C53">D</text>
+<text x="413.915" y="247.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#042C53">2</text>
+<rect x="443" y="108" width="12" height="32" rx="0" fill="#E1F5EE" stroke="none" stroke-width="0"/>
+<rect x="443" y="140" width="12" height="48" rx="0" fill="#E6F1FB" stroke="none" stroke-width="0"/>
+<path d="M443 140V108H455V140" fill="none" stroke="#1D9E75" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M443 140V188H455V140" fill="none" stroke="#378ADD" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="398.471" y="145" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#2C2C2A">R</text>
+<text x="411.554" y="148.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">w2</text>
+<text x="473" y="118" font-family="sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#04342C">上</text>
+<text x="473" y="174" font-family="sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#042C53">下</text>
+<circle cx="371" cy="214" r="3.1" fill="#2C2C2A"/>
+<path d="M490 140 L467.00 140.00" fill="none" stroke="#2C2C2A" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="456,140 467.00,136.50 467.00,143.50" fill="#2C2C2A" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M490 140H516 M490 140V92H549 M557 92H616V167H603 M616 167H646 M516 195H490V255" fill="none" stroke="#2C2C2A" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M549 79v26 M557 79v26" fill="none" stroke="#2C2C2A" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="583" y="76" font-family="sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#2C2C2A">C</text>
+<polygon points="516,111 603,167 516,223" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="528" y="144" font-family="sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#2C2C2A">−</text>
+<text x="528" y="200" font-family="sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#2C2C2A">+</text>
+<text x="546.442" y="172" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">A</text>
+<text x="555.502" y="175.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">2</text>
+<rect x="485" y="212" width="10" height="28" rx="0" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<path d="M480 255h20 M484 259h12 M488 263h4" fill="none" stroke="#2C2C2A" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="514.442" y="240" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">R</text>
+<text x="523.554" y="243.5" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">5</text>
+<circle cx="490" cy="140" r="3.1" fill="#2C2C2A"/>
+<circle cx="616" cy="167" r="3.1" fill="#2C2C2A"/>
+<circle cx="646" cy="167" r="4.2" fill="#FAF9F5" stroke="#2C2C2A" stroke-width="1.7"/>
+<text x="634.163" y="192" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">u</text>
+<text x="646.67" y="195.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">O2</text>
+<rect x="91" y="310" width="148" height="28" rx="5" fill="#E6F1FB" stroke="none" stroke-width="0"/>
+<text x="131.442" y="329" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#042C53">T</text>
+<text x="139.777" y="332.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#042C53">1</text>
+<text x="160.442" y="329" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#042C53">D</text>
+<text x="169.554" y="332.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#042C53">2</text>
+<text x="191" y="329" font-family="sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#042C53">导通</text>
+<path d="M240 344V540" fill="none" stroke="#888780" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<rect x="241" y="310" width="98" height="28" rx="5" fill="#E1F5EE" stroke="none" stroke-width="0"/>
+<text x="256.442" y="329" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#04342C">T</text>
+<text x="264.777" y="332.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#04342C">2</text>
+<text x="285.442" y="329" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#04342C">D</text>
+<text x="294.554" y="332.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#04342C">1</text>
+<text x="316" y="329" font-family="sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#04342C">导通</text>
+<path d="M340 344V540" fill="none" stroke="#888780" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<rect x="341" y="310" width="148" height="28" rx="5" fill="#E6F1FB" stroke="none" stroke-width="0"/>
+<text x="381.442" y="329" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#042C53">T</text>
+<text x="389.777" y="332.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#042C53">1</text>
+<text x="410.442" y="329" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#042C53">D</text>
+<text x="419.554" y="332.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#042C53">2</text>
+<text x="441" y="329" font-family="sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#042C53">导通</text>
+<path d="M490 344V540" fill="none" stroke="#888780" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<rect x="491" y="310" width="98" height="28" rx="5" fill="#E1F5EE" stroke="none" stroke-width="0"/>
+<text x="506.442" y="329" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#04342C">T</text>
+<text x="514.777" y="332.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#04342C">2</text>
+<text x="535.442" y="329" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#04342C">D</text>
+<text x="544.554" y="332.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#04342C">1</text>
+<text x="566" y="329" font-family="sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#04342C">导通</text>
+<path d="M590 344V540" fill="none" stroke="#888780" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<text x="627" y="320" font-family="sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#2C2C2A">示例</text>
+<text x="627" y="337" font-family="sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#2C2C2A">q = 0.6</text>
+<path d="M90 429 L90.00 350.00" fill="none" stroke="#2C2C2A" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="90,342 93.00,350.00 87.00,350.00" fill="#2C2C2A" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M90 392 L630.00 392.00" fill="none" stroke="#2C2C2A" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="639,392 630.00,395.50 630.00,388.50" fill="#2C2C2A" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="653" y="397" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#2C2C2A">t</text>
+<text x="32.555" y="344.62" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">u</text>
+<text x="44.784" y="348.12" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">O1</text>
+<text x="60.729" y="344.62" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">(t)</text>
+<text x="53.1395" y="369" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">+U</text>
+<text x="66.642" y="372.5" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">Z</text>
+<path d="M86 365h4" fill="none" stroke="#2C2C2A" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="53.1395" y="423" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">−U</text>
+<text x="66.642" y="426.5" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">Z</text>
+<path d="M86 419h4" fill="none" stroke="#2C2C2A" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90 542 L90.00 453.00" fill="none" stroke="#2C2C2A" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="90,445 93.00,453.00 87.00,453.00" fill="#2C2C2A" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M90 500 L630.00 500.00" fill="none" stroke="#2C2C2A" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="639,500 630.00,503.50 630.00,496.50" fill="#2C2C2A" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="653" y="505" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#2C2C2A">t</text>
+<text x="32.555" y="447.62" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">u</text>
+<text x="44.784" y="451.12" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">O2</text>
+<text x="60.729" y="447.62" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">(t)</text>
+<text x="53.1395" y="472" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">+U</text>
+<text x="66.642" y="475.5" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">T</text>
+<path d="M86 468h4" fill="none" stroke="#2C2C2A" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M91 468H619" fill="none" stroke="#E5E4DF" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<text x="53.1395" y="536" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">−U</text>
+<text x="66.642" y="539.5" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">T</text>
+<path d="M86 532h4" fill="none" stroke="#2C2C2A" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M91 532H619" fill="none" stroke="#E5E4DF" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<path d="M240 365V419" fill="none" stroke="#2C2C2A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90 365H240" fill="none" stroke="#378ADD" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90 468L240 532" fill="none" stroke="#378ADD" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90" cy="468" r="3.2" fill="#378ADD"/>
+<path d="M340 365V419" fill="none" stroke="#2C2C2A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240 419H340" fill="none" stroke="#1D9E75" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240 532L340 468" fill="none" stroke="#1D9E75" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="240" cy="532" r="3.2" fill="#1D9E75"/>
+<path d="M490 365V419" fill="none" stroke="#2C2C2A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M340 365H490" fill="none" stroke="#378ADD" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M340 468L490 532" fill="none" stroke="#378ADD" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="340" cy="468" r="3.2" fill="#378ADD"/>
+<path d="M590 365V419" fill="none" stroke="#2C2C2A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M490 419H590" fill="none" stroke="#1D9E75" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M490 532L590 468" fill="none" stroke="#1D9E75" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="490" cy="532" r="3.2" fill="#1D9E75"/>
+<path d="M590 365h30" fill="none" stroke="#378ADD" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M590 468l30 12.8" fill="none" stroke="#378ADD" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="590" cy="468" r="3.2" fill="#378ADD"/>
+<text x="90" y="560.62" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">0</text>
+<text x="236.442" y="560.62" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">T</text>
+<text x="244.777" y="564.12" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">1</text>
+<text x="340" y="560.62" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">T</text>
+<text x="474.077" y="560.62" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">T</text>
+<text x="486.442" y="560.62" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">+</text>
+<text x="498.807" y="560.62" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">T</text>
+<text x="507.142" y="564.12" font-family="sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#2C2C2A">1</text>
+<text x="590" y="560.62" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2C2C2A">2T</text>
+<rect x="18" y="578" width="310" height="95" rx="9" fill="#E6F1FB" stroke="none" stroke-width="0"/>
+<text x="40.442" y="603" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#042C53">D</text>
+<text x="49.554" y="606.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#042C53">2</text>
+<text x="91" y="603" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#042C53">充电支路</text>
+<text x="110.49" y="645.28" font-family="sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#042C53">T</text>
+<text x="119.714" y="648.78" font-family="sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#042C53">1</text>
+<text x="133.722" y="645.28" font-family="sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#042C53">=</text>
+<path d="M144.39 640h96.00" fill="none" stroke="#042C53" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="153.564" y="631.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#042C53">2</text>
+<text x="167.149" y="631.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#042C53">R</text>
+<text x="176.622" y="635.45" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#042C53">2</text>
+<text x="189.095" y="631.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#042C53">R</text>
+<text x="208.039" y="635.45" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#042C53">w2下</text>
+<text x="229.983" y="631.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#042C53">C</text>
+<text x="181.423" y="661.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#042C53">α</text>
+<text x="195.638" y="661.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#042C53">R</text>
+<text x="205.111" y="665.45" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#042C53">1</text>
+<rect x="352" y="578" width="310" height="95" rx="9" fill="#E1F5EE" stroke="none" stroke-width="0"/>
+<text x="374.442" y="603" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#04342C">D</text>
+<text x="383.554" y="606.5" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#04342C">1</text>
+<text x="425" y="603" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#04342C">放电支路</text>
+<text x="444.49" y="645.28" font-family="sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#04342C">T</text>
+<text x="453.714" y="648.78" font-family="sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#04342C">2</text>
+<text x="467.722" y="645.28" font-family="sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#04342C">=</text>
+<path d="M478.39 640h96.00" fill="none" stroke="#04342C" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="487.564" y="631.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#04342C">2</text>
+<text x="501.149" y="631.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#04342C">R</text>
+<text x="510.622" y="635.45" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#04342C">2</text>
+<text x="523.095" y="631.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#04342C">R</text>
+<text x="542.039" y="635.45" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#04342C">w2上</text>
+<text x="563.983" y="631.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#04342C">C</text>
+<text x="515.423" y="661.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#04342C">α</text>
+<text x="529.638" y="661.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#04342C">R</text>
+<text x="539.111" y="665.45" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#04342C">1</text>
+<rect x="18" y="686" width="644" height="70" rx="8" fill="#F1EFE8" stroke="none" stroke-width="0"/>
+<path d="M263 700v42" fill="none" stroke="#E5E4DF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M477 700v42" fill="none" stroke="#E5E4DF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54.438" y="725.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">T</text>
+<text x="68.4005" y="725.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">=</text>
+<text x="82.363" y="725.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">T</text>
+<text x="91.0035" y="729.45" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">1</text>
+<text x="103.442" y="725.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">+</text>
+<text x="117.404" y="725.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">T</text>
+<text x="126.044" y="729.45" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">2</text>
+<text x="138.482" y="725.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">=</text>
+<path d="M147.86 721h82.28" fill="none" stroke="#2C2C2A" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="156.754" y="712.62" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#2C2C2A">2</text>
+<text x="169.7" y="712.62" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#2C2C2A">R</text>
+<text x="178.812" y="716.12" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">2</text>
+<text x="190.924" y="712.62" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#2C2C2A">R</text>
+<text x="204.007" y="716.12" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">w2</text>
+<text x="220.09" y="712.62" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#2C2C2A">C</text>
+<text x="178.391" y="742.62" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#2C2C2A">α</text>
+<text x="191.925" y="742.62" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#2C2C2A">R</text>
+<text x="201.037" y="746.12" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">1</text>
+<text x="315.322" y="725.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">q</text>
+<text x="328.872" y="725.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">=</text>
+<path d="M338.25 721h25.67" fill="none" stroke="#2C2C2A" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="347.529" y="712.62" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#2C2C2A">T</text>
+<text x="355.864" y="716.12" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">1</text>
+<text x="351.087" y="742.62" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#2C2C2A">T</text>
+<text x="373.302" y="725.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">=</text>
+<path d="M382.68 721h46.17" fill="none" stroke="#2C2C2A" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="392.736" y="712.62" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#2C2C2A">R</text>
+<text x="411.319" y="716.12" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">w2下</text>
+<text x="398.236" y="742.62" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#2C2C2A">R</text>
+<text x="411.319" y="746.12" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">w2</text>
+<text x="530.372" y="725.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">U</text>
+<text x="540.148" y="729.45" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">T</text>
+<text x="552.888" y="725.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">=</text>
+<path d="M562.27 721h27.22" fill="none" stroke="#2C2C2A" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="572.322" y="712.62" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#2C2C2A">R</text>
+<text x="581.434" y="716.12" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">2</text>
+<text x="572.322" y="742.62" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#2C2C2A">R</text>
+<text x="581.434" y="746.12" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">1</text>
+<text x="599.907" y="725.95" font-family="sans-serif" font-size="15" font-weight="500" text-anchor="middle" fill="#2C2C2A">U</text>
+<text x="609.682" y="729.45" font-family="sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#2C2C2A">Z</text>
+</svg>
